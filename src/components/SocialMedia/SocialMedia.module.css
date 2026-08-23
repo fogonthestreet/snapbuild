@@ -31,7 +31,7 @@
   position: absolute;
   z-index: -1;
   inset: -15%;
-  background: url("/images/social-media/background.png") center / cover;
+  background: url("/snapbuild/images/social-media/background.png") center / cover;
   /* opacity: 0.8; */
   transform: translate3d(
       calc(var(--scene-x) * -12px),

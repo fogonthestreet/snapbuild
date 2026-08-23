@@ -312,54 +312,54 @@ export const copy = {
 export const useCasesTabs: readonly UseCaseTab[] = [
   {
     label: copy.UseCases.websites, items: [
-      { title: copy.UseCases.webResultTitle, description: copy.UseCases.webResultDescription, media: "/images/use-cases/use-cases-tab1-item1-v2.webp" },
-      { title: copy.UseCases.webPageTitle, description: copy.UseCases.webPageDescription, media: "/images/use-cases/use-cases-tab1-item2.webp" },
-      { title: copy.UseCases.webEditorTitle, description: copy.UseCases.webEditorDescription, media: "/images/use-cases/use-cases-tab1-item3.webp" },
-      { title: copy.UseCases.webAudienceTitle, description: copy.UseCases.webAudienceDescription, media: "/images/use-cases/use-cases-web-04.webp" },
+      { title: copy.UseCases.webResultTitle, description: copy.UseCases.webResultDescription, media: "/snapbuild/images/use-cases/use-cases-tab1-item1-v2.webp" },
+      { title: copy.UseCases.webPageTitle, description: copy.UseCases.webPageDescription, media: "/snapbuild/images/use-cases/use-cases-tab1-item2.webp" },
+      { title: copy.UseCases.webEditorTitle, description: copy.UseCases.webEditorDescription, media: "/snapbuild/images/use-cases/use-cases-tab1-item3.webp" },
+      { title: copy.UseCases.webAudienceTitle, description: copy.UseCases.webAudienceDescription, media: "/snapbuild/images/use-cases/use-cases-web-04.webp" },
     ]
   },
   {
     label: copy.UseCases.images, items: [
-      { title: copy.UseCases.imageStyleTitle, description: copy.UseCases.imageStyleDescription, media: "/images/use-cases/use-cases-img-01.webp" },
-      { title: copy.UseCases.imageAccuracyTitle, description: copy.UseCases.imageAccuracyDescription, media: "/images/use-cases/use-cases-tab2-item2.webp" },
-      { title: copy.UseCases.imageEditingTitle, description: copy.UseCases.imageEditingDescription, media: "/images/use-cases/use-cases-tab2-item3.webp" },
-      { title: copy.UseCases.imageFormatsTitle, description: copy.UseCases.imageFormatsDescription, media: "/images/use-cases/use-cases-tab2-item4.webp" },
+      { title: copy.UseCases.imageStyleTitle, description: copy.UseCases.imageStyleDescription, media: "/snapbuild/images/use-cases/use-cases-img-01.webp" },
+      { title: copy.UseCases.imageAccuracyTitle, description: copy.UseCases.imageAccuracyDescription, media: "/snapbuild/images/use-cases/use-cases-tab2-item2.webp" },
+      { title: copy.UseCases.imageEditingTitle, description: copy.UseCases.imageEditingDescription, media: "/snapbuild/images/use-cases/use-cases-tab2-item3.webp" },
+      { title: copy.UseCases.imageFormatsTitle, description: copy.UseCases.imageFormatsDescription, media: "/snapbuild/images/use-cases/use-cases-tab2-item4.webp" },
     ]
   },
   {
     label: copy.UseCases.video, items: [
-      { title: copy.UseCases.videoFramesTitle, description: copy.UseCases.videoFramesDescription, media: "/images/use-cases/use-cases-vid-01.webp" },
-      { title: copy.UseCases.videoQualityTitle, description: copy.UseCases.videoQualityDescription, media: "/images/use-cases/use-cases-tab3-item2.webp" },
-      { title: copy.UseCases.videoStyleTitle, description: copy.UseCases.videoStyleDescription, media: "/images/use-cases/use-cases-tab3-item3.webp" },
-      { title: copy.UseCases.videoAdaptationsTitle, description: copy.UseCases.videoAdaptationsDescription, media: "/images/use-cases/use-cases-tab3-item4.webp" },
+      { title: copy.UseCases.videoFramesTitle, description: copy.UseCases.videoFramesDescription, media: "/snapbuild/images/use-cases/use-cases-vid-01.webp" },
+      { title: copy.UseCases.videoQualityTitle, description: copy.UseCases.videoQualityDescription, media: "/snapbuild/images/use-cases/use-cases-tab3-item2.webp" },
+      { title: copy.UseCases.videoStyleTitle, description: copy.UseCases.videoStyleDescription, media: "/snapbuild/images/use-cases/use-cases-tab3-item3.webp" },
+      { title: copy.UseCases.videoAdaptationsTitle, description: copy.UseCases.videoAdaptationsDescription, media: "/snapbuild/images/use-cases/use-cases-tab3-item4.webp" },
     ]
   },
   {
     label: copy.UseCases.banners, items: [
-      { title: copy.UseCases.bannerIdeaTitle, description: copy.UseCases.bannerIdeaDescription, media: "/images/use-cases/use-cases-tab4-item1.webp" },
-      { title: copy.UseCases.bannerSizesTitle, description: copy.UseCases.bannerSizesDescription, media: "/images/use-cases/use-cases-tab4-item2.webp" },
-      { title: copy.UseCases.bannerEditingTitle, description: copy.UseCases.bannerEditingDescription, media: "/images/use-cases/use-cases-tab4-item3.webp" },
-      { title: copy.UseCases.bannerExportTitle, description: copy.UseCases.bannerExportDescription, media: "/images/use-cases/use-cases-tab4-item4.webp" },
+      { title: copy.UseCases.bannerIdeaTitle, description: copy.UseCases.bannerIdeaDescription, media: "/snapbuild/images/use-cases/use-cases-tab4-item1.webp" },
+      { title: copy.UseCases.bannerSizesTitle, description: copy.UseCases.bannerSizesDescription, media: "/snapbuild/images/use-cases/use-cases-tab4-item2.webp" },
+      { title: copy.UseCases.bannerEditingTitle, description: copy.UseCases.bannerEditingDescription, media: "/snapbuild/images/use-cases/use-cases-tab4-item3.webp" },
+      { title: copy.UseCases.bannerExportTitle, description: copy.UseCases.bannerExportDescription, media: "/snapbuild/images/use-cases/use-cases-tab4-item4.webp" },
     ]
   },
   {
     label: copy.UseCases.presentations, items: [
-      { title: copy.UseCases.presentationPromptTitle, description: copy.UseCases.presentationPromptDescription, media: "/images/use-cases/use-cases-pres-01.jpg" },
-      { title: copy.UseCases.presentationDesignSystemTitle, description: copy.UseCases.presentationDesignSystemDescription, media: "/images/use-cases/use-cases-tab5-item2.webp" },
-      { title: copy.UseCases.presentationEditingTitle, description: copy.UseCases.presentationEditingDescription, media: "/images/use-cases/use-cases-tab5-item3.webp" },
-      { title: copy.UseCases.presentationExportTitle, description: copy.UseCases.presentationExportDescription, media: "/images/use-cases/use-cases-tab5-item4.webp" },
+      { title: copy.UseCases.presentationPromptTitle, description: copy.UseCases.presentationPromptDescription, media: "/snapbuild/images/use-cases/use-cases-pres-01.jpg" },
+      { title: copy.UseCases.presentationDesignSystemTitle, description: copy.UseCases.presentationDesignSystemDescription, media: "/snapbuild/images/use-cases/use-cases-tab5-item2.webp" },
+      { title: copy.UseCases.presentationEditingTitle, description: copy.UseCases.presentationEditingDescription, media: "/snapbuild/images/use-cases/use-cases-tab5-item3.webp" },
+      { title: copy.UseCases.presentationExportTitle, description: copy.UseCases.presentationExportDescription, media: "/snapbuild/images/use-cases/use-cases-tab5-item4.webp" },
     ]
   },
 ] as const;
 
 export const testimonials = [
-  { quote: copy.Testimonials.quoteOne, name: copy.Testimonials.nameOne, role: copy.Testimonials.roleOne, image: "/images/testimonials/210e7453-55a2-4f1b-a7bd-79bff0b69ad2.png" },
-  { quote: copy.Testimonials.quoteTwo, name: copy.Testimonials.nameTwo, role: copy.Testimonials.roleTwo, image: "/images/testimonials/71299dc4-3d00-41ae-9af3-ccb7c8466adf.png" },
-  { quote: copy.Testimonials.quoteThree, name: copy.Testimonials.nameThree, role: copy.Testimonials.roleThree, image: "/images/testimonials/8f85a024-b86f-475c-88d6-a18271345aac.png" },
+  { quote: copy.Testimonials.quoteOne, name: copy.Testimonials.nameOne, role: copy.Testimonials.roleOne, image: "/snapbuild/images/testimonials/210e7453-55a2-4f1b-a7bd-79bff0b69ad2.png" },
+  { quote: copy.Testimonials.quoteTwo, name: copy.Testimonials.nameTwo, role: copy.Testimonials.roleTwo, image: "/snapbuild/images/testimonials/71299dc4-3d00-41ae-9af3-ccb7c8466adf.png" },
+  { quote: copy.Testimonials.quoteThree, name: copy.Testimonials.nameThree, role: copy.Testimonials.roleThree, image: "/snapbuild/images/testimonials/8f85a024-b86f-475c-88d6-a18271345aac.png" },
 ] as const;
 
 export const featuredTestimonial = {
-  quote: copy.Testimonials.featuredQuote, name: copy.Testimonials.featuredName, role: copy.Testimonials.featuredRole, image: "/images/testimonials/8fd63dc8-9569-4f63-b938-38ae4031a466.png",
+  quote: copy.Testimonials.featuredQuote, name: copy.Testimonials.featuredName, role: copy.Testimonials.featuredRole, image: "/snapbuild/images/testimonials/8fd63dc8-9569-4f63-b938-38ae4031a466.png",
 } as const;
 
 export const socialMediaContent = {

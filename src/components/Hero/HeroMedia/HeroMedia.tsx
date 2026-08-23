@@ -1,4 +1,4 @@
-﻿import cx from "classnames";
+import cx from "classnames";
 
 import styles from "./HeroMedia.module.css";
 
@@ -14,7 +14,7 @@ export default function HeroMedia({ motionReady }: HeroMediaProps) {
         className={styles.shot}
         data-cms-image="hero.app-screenshot"
         data-cms-no-generate=""
-        src="/images/hero/hero-snapbuild-2026-08-07-v2.webp"
+        src="/snapbuild/images/hero/hero-snapbuild-2026-08-07-v2.webp"
         width={2632}
         height={1386}
       />
