@@ -1,0 +1,4 @@
+.item { display: flex; align-items: flex-start; gap: calc(8 / 14.4 * 1vw); color: #35353b; font-size: calc(14 / 14.4 * 1vw); line-height: 1.35; }
+.check { display: inline-flex; width: calc(18 / 14.4 * 1vw); height: calc(18 / 14.4 * 1vw); flex: 0 0 auto; align-items: center; justify-content: center; border-radius: 50%; color: #d85228; background: #fff0e9; font-size: calc(11 / 14.4 * 1vw); font-weight: 600; }
+@media (max-width: 1023px) { .item { gap: calc(7 / 8.1 * 1vw); font-size: calc(13 / 8.1 * 1vw); }.check { width: calc(17 / 8.1 * 1vw); height: calc(17 / 8.1 * 1vw); font-size: calc(10 / 8.1 * 1vw); } }
+@media (max-width: 767px) { .item { gap: calc(7 / 3.75 * 1vw); font-size: calc(13 / 3.75 * 1vw); }.check { width: calc(17 / 3.75 * 1vw); height: calc(17 / 3.75 * 1vw); font-size: calc(10 / 3.75 * 1vw); } }

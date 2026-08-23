@@ -1,0 +1,854 @@
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/4efb64c98564a485.woff2') format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/a19207ee16183cf9.woff2') format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/71a270ac7a117604.woff2') format("woff2");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/338e00cfcdd97ba5.woff2') format("woff2");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/75281c475ecb3a09.woff2') format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@layer components;
+
+@property --tw-duration {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-space-x-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-divide-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-leading {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-fraction {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ease {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-content {
+  syntax: "*";
+  inherits: false;
+  initial-value: "";
+}
+
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+.footer .container {
+	padding-inline: 0;
+}
+
+.footer[data-section="footer/columns"] .container {
+	padding-inline: var(--footer-columns-padding-inline);
+}
+
+.footer {
+	--container-bg: transparent;
+		--container-padding-inline: calc(60 / 19.2 * 1vw);
+	@media (max-width: 767px) {
+		--container-padding-inline: calc(45 / 3.75 * 1vw);
+	}
+
+		--container-padding-block: unset;
+
+		--footer-container-padding-block-end: calc(20 / 19.2 * 1vw);
+	@media (max-width: 767px) {
+		--footer-container-padding-block-end: calc(10 / 3.75 * 1vw);
+	}
+
+									}
+.reveal.isVisible {
+	opacity: 1;
+	transform: none;
+}
+  @keyframes dds-marquee-scroll { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(var(--dds-marquee-loop-offset, -50%), 0, 0); } }
+
+  .ddsFooter { background: #F2F2F4; color: #000000; font-family: var(--font-primary, "Satoshi Variable", sans-serif); display: flex; flex-direction: column; gap: calc(40 / 14.4 * 1vw); padding: calc(32 / 14.4 * 1vw) calc(40 / 14.4 * 1vw) calc(40 / 14.4 * 1vw); }
+  .ddsFooterTop { display: flex; justify-content: space-between; align-items: flex-start; gap: calc(48 / 14.4 * 1vw); }
+  .ddsFooterBrand { display: flex; flex-direction: column; gap: calc(16 / 14.4 * 1vw); flex: 0 0 calc(297 / 14.4 * 1vw); }
+  .ddsFooterLogo { display: inline-flex; width: calc(153 / 14.4 * 1vw); aspect-ratio: 153 / 22; }
+  .ddsFooterLogo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .ddsFooterEmail { color: #5a5b62; text-decoration: none; font-size: calc(14 / 14.4 * 1vw); line-height: 1.4286; font-weight: 500; }
+  .ddsFooterEmail:hover { opacity: 0.7; }
+  .ddsFooterTagline { margin: 0; color: #5a5b62; font-size: calc(14 / 14.4 * 1vw); line-height: 1.4286; font-weight: 500; max-width: calc(297 / 14.4 * 1vw); }
+  .ddsFooterLinks { display: grid; grid-template-columns: repeat(3, auto); gap: calc(48 / 14.4 * 1vw); }
+  .ddsFooterCol { display: flex; flex-direction: column; gap: calc(16 / 14.4 * 1vw); }
+  .ddsFooterColTitle { margin: 0; color: #000000; font-size: calc(16 / 14.4 * 1vw); line-height: 1.5; font-weight: 600; }
+  .ddsFooterList { display: flex; flex-direction: column; gap: calc(12 / 14.4 * 1vw); }
+  .ddsFooterLink { color: #5a5b62; text-decoration: none; font-size: calc(16 / 14.4 * 1vw); line-height: 1.5; font-weight: 500; }
+  .ddsFooterLink:hover { opacity: 0.7; }
+  .ddsFooterLegal { display: flex; justify-content: space-between; align-items: center; gap: calc(16 / 14.4 * 1vw); padding-top: calc(24 / 14.4 * 1vw); border-top: 1px solid rgba(0, 0, 0, 0.1); }
+  .ddsFooterCopyright { margin: 0; color: #000000; font-size: calc(14 / 14.4 * 1vw); line-height: 1.4286; font-weight: 500; }
+
+  .ddsFooterLegal .ddsFooterEmail { color: #000000; }
+
+  @media (max-width: 1023px) {
+    .ddsFooter { gap: calc(40 / 8.1 * 1vw); padding: calc(32 / 8.1 * 1vw) calc(20 / 8.1 * 1vw) calc(32 / 8.1 * 1vw); }
+    .ddsFooterTop { flex-direction: column; gap: calc(32 / 8.1 * 1vw); }
+    .ddsFooterBrand { flex: 0 0 auto; }
+    .ddsFooterLinks { grid-template-columns: repeat(2, 1fr); gap: calc(32 / 8.1 * 1vw) calc(24 / 8.1 * 1vw); }
+    .ddsFooterCol { gap: calc(16 / 8.1 * 1vw); }
+    .ddsFooterColTitle { font-size: calc(16 / 8.1 * 1vw); }
+    .ddsFooterList { gap: calc(12 / 8.1 * 1vw); }
+    .ddsFooterLink { font-size: calc(16 / 8.1 * 1vw); }
+    .ddsFooterLegal { padding-top: calc(24 / 8.1 * 1vw); }
+    .ddsFooterCopyright, .ddsFooterEmail { font-size: calc(14 / 8.1 * 1vw); }
+  }
+
+@media (max-width: 767px) {
+    .ddsFooter { gap: calc(24 / 3.75 * 1vw); padding: calc(24 / 3.75 * 1vw) calc(16 / 3.75 * 1vw) calc(24 / 3.75 * 1vw); }
+    .ddsFooterTop { gap: calc(32 / 3.75 * 1vw); }
+    .ddsFooterBrand { gap: calc(12 / 3.75 * 1vw); }
+    .ddsFooterLogo { width: calc(153 / 3.75 * 1vw); }
+    .ddsFooterEmail { font-size: calc(14 / 3.75 * 1vw); }
+    .ddsFooterTagline { font-size: calc(14 / 3.75 * 1vw); max-width: none; }
+    .ddsFooterLinks { display: grid; grid-template-columns: repeat(2, 1fr); gap: calc(32 / 8.1 * 1vw) calc(24 / 8.1 * 1vw); }
+    .ddsFooterCol { gap: calc(16 / 8.1 * 1vw); }
+    .ddsFooterColTitle { font-size: calc(16 / 8.1 * 1vw); }
+    .ddsFooterList { gap: calc(12 / 8.1 * 1vw); }
+    .ddsFooterLink { font-size: calc(16 / 8.1 * 1vw); }
+    .ddsFooterLegal { flex-direction: column; align-items: flex-start; gap: calc(8 / 3.75 * 1vw); padding-top: calc(20 / 3.75 * 1vw); }
+    .ddsFooterCopyright { font-size: calc(14 / 3.75 * 1vw); min-height: calc(40 / 3.75 * 1vw); }
+  }.ddsCookie.isVisible{opacity:1;transform:translateY(0);pointer-events:auto}
+
+
+.ddsFooter {
+  background-color: #f5f5f6;
+}
+
+@keyframes hero-copy-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes hero-media-enter {
+  from { opacity: 0; transform: translateY(46px) scale(0.975); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes logo-reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ddsFooterEmailMobile {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+
+  :global(#footer) .ddsFooterTop,:global(
+  #footer) .ddsFooterLinks {
+    height: auto !important;
+    min-height: 0;
+  }
+
+  :global(#footer) .ddsFooterLegal {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 1023px) {
+
+  /* The menu is toggled with display, which can't transition вЂ” so the panel and
+     its children animate instead. Going display:none -> flex replays them. */
+}
+
+@keyframes dds-menu-panel-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes dds-menu-item-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-menu-cta-in {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-next {
+  from { opacity: 0; transform: translateX(24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-prev {
+  from { opacity: 0; transform: translateX(-24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 767px) {
+
+  :global(#footer) .ddsFooterEmailMobile {
+    display: block;
+  }
+
+  :global(#footer) .ddsFooterLegal > a {
+    display: none !important;
+  }
+
+  /* Vertical scrolling stays with the browser; the horizontal axis is used to
+     page through the slides. */
+
+  /* The exported dividers use alpha. Under the sticky columns that exposes
+     the moving cells and makes one divider look doubled while scrolling. */
+}
+
+/* The step-2 render is a centred object, so the mobile 2/1 and tablet 1/1 crops
+   cut it off. It ships per-breakpoint reframes instead; `display: contents`
+   keeps the <img> laid out exactly as the unwrapped siblings. */
+
+/* Keep one static, contained logo group outside the mobile marquee layout. */
+
+@keyframes dds-btn-text-sweep {
+  from {
+    background-position: 100% 50%;
+  }
+  to {
+    background-position: 0% 50%;
+  }
+}
+@keyframes dds-btn-text-shine {
+  from {
+    background-position: 100% 50%, 0% 50%;
+  }
+  to {
+    background-position: 0% 50%, 0% 50%;
+  }
+}
+
+.ddsReveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.ddsReveal.isVisible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ddsReveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+:global(#footer) .ddsFooterLinks {
+  display: grid;
+}
+@keyframes cta-blob-a {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(26%, 30%) scale(1.4);
+  }
+}
+@keyframes cta-blob-b {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-26%, -25%) scale(1.35);
+  }
+}
+@keyframes cta-shine {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate(-18%, 18%) scale(1.15);
+    opacity: 0.8;
+  }
+}
+@media(max-width:1023px){
+
+.ddsMarquee.isVisible .ddsMarqueeTrack[data-marquee-built]{animation-play-state:running}
+}
+.ddsLightbox.isVisible { opacity: 1; }
+/* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+/* Pinning body (rather than overflow:hidden on html) keeps the page from
+   losing its scroll offset while the lightbox is open. */
+
+
+/* Generated by scripts/build-large-screen-css.mjs вЂ” do not edit by hand.
+   Run `npm run build` (or `node scripts/build-large-screen-css.mjs`) to refresh.
+
+   Keeps the 1440px desktop design coherent from 1440px up to 5K.
+   1440вЂ“2560px  the scale stays fluid вЂ” plain-px values are converted
+                    so they grow with the vw ones instead of lagging behind.
+   2560px and up   frozen at 1.7777777777777777x the authored design, page centred. */
+
+@media (min-width: 1440px) and (max-width: 2559.98px) {
+  .footer .container {
+    padding-inline: 0;
+  }
+  .footer[data-section="footer/columns"] .container {
+    padding-inline: var(--footer-columns-padding-inline);
+  }
+  .ddsFooter {
+    gap: calc(40 / 14.4 * 1vw);
+    padding: calc(32 / 14.4 * 1vw) calc(40 / 14.4 * 1vw) calc(40 / 14.4 * 1vw);
+  }
+  .ddsFooterTop {
+    gap: calc(48 / 14.4 * 1vw);
+  }
+  .ddsFooterBrand {
+    gap: calc(16 / 14.4 * 1vw);
+  }
+  .ddsFooterLogo {
+    width: calc(153 / 14.4 * 1vw);
+  }
+  .ddsFooterLogo img {
+    width: 100%;
+    height: 100%;
+  }
+  .ddsFooterEmail {
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: 1.4286;
+  }
+  .ddsFooterTagline {
+    margin: 0;
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: 1.4286;
+    max-width: calc(297 / 14.4 * 1vw);
+  }
+  .ddsFooterLinks {
+    gap: calc(48 / 14.4 * 1vw);
+  }
+  .ddsFooterCol {
+    gap: calc(16 / 14.4 * 1vw);
+  }
+  .ddsFooterColTitle {
+    margin: 0;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: 1.5;
+  }
+  .ddsFooterList {
+    gap: calc(12 / 14.4 * 1vw);
+  }
+  .ddsFooterLink {
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: 1.5;
+  }
+  .ddsFooterLegal {
+    gap: calc(16 / 14.4 * 1vw);
+    padding-top: calc(24 / 14.4 * 1vw);
+  }
+  .ddsFooterCopyright {
+    margin: 0;
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: 1.4286;
+  }
+  :global(#footer) .ddsFooterTop,:global(
+  #footer) .ddsFooterLinks {
+    height: auto !important;
+    min-height: 0;
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+}
+
+@media (min-width: 2560px) {
+  /* Stop the page itself from stretching; html keeps painting the page colour
+     in the gutters, so the frame reads as intentional margin. */
+
+  /* The header is fixed, so it sits outside the centred body and needs the
+     same frame applied to itself. */
+  .footer .container {
+    padding-inline: 0;
+  }
+  .footer[data-section="footer/columns"] .container {
+    padding-inline: var(--footer-columns-padding-inline);
+  }
+  .ddsFooter {
+    gap: 71.111px;
+    padding: 56.889px 71.111px 71.111px;
+  }
+  .ddsFooterTop {
+    gap: 85.333px;
+  }
+  .ddsFooterBrand {
+    gap: 28.444px;
+    flex: 0 0 528px;
+  }
+  .ddsFooterLogo {
+    width: 272px;
+  }
+  .ddsFooterLogo img {
+    width: 100%;
+    height: 100%;
+  }
+  .ddsFooterEmail {
+    font-size: 24.889px;
+    line-height: 1.4286;
+  }
+  .ddsFooterTagline {
+    margin: 0;
+    font-size: 24.889px;
+    line-height: 1.4286;
+    max-width: 528px;
+  }
+  .ddsFooterLinks {
+    gap: 85.333px;
+  }
+  .ddsFooterCol {
+    gap: 28.444px;
+  }
+  .ddsFooterColTitle {
+    margin: 0;
+    font-size: 28.444px;
+    line-height: 1.5;
+  }
+  .ddsFooterList {
+    gap: 21.333px;
+  }
+  .ddsFooterLink {
+    font-size: 28.444px;
+    line-height: 1.5;
+  }
+  .ddsFooterLegal {
+    gap: 28.444px;
+    padding-top: 42.667px;
+  }
+  .ddsFooterCopyright {
+    margin: 0;
+    font-size: 24.889px;
+    line-height: 1.4286;
+  }
+  :global(#footer) .ddsFooterTop,:global(
+  #footer) .ddsFooterLinks {
+    height: auto !important;
+    min-height: 0;
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+
+  /* Hand-written, kept last so it wins over the generated rules above.
+
+     The hero gradient is the one element that should not stop at the frame вЂ”
+     it runs to the screen edges, inset only by the hero's own padding. Negative
+     inline margins pull it back out of the centred body; the content column
+     keeps the frame so the headline stays where it was designed.
+     overflow-x:clip absorbs the classic-scrollbar overhang of 100vw without
+     creating a scroll container, so the fixed header is unaffected. */
+}
+
+.footer { --Footer-module: initial; }
+.ddsFooter { --Footer-module: initial; }
+.ddsReveal { --Footer-module: initial; }
+.isVisible { --Footer-module: initial; }
+.ddsFooterTop { --Footer-module: initial; }
+.ddsFooterBrand { --Footer-module: initial; }
+.ddsFooterLogo { --Footer-module: initial; }
+.ddsFooterTagline { --Footer-module: initial; }
+.ddsFooterLinks { --Footer-module: initial; }
+.ddsFooterCol { --Footer-module: initial; }
+.ddsFooterColTitle { --Footer-module: initial; }
+.ddsFooterList { --Footer-module: initial; }
+.ddsFooterLink { --Footer-module: initial; }
+.ddsFooterEmailMobile { --Footer-module: initial; }
+.ddsFooterLegal { --Footer-module: initial; }
+.ddsFooterCopyright { --Footer-module: initial; }
+.ddsFooterEmail { --Footer-module: initial; }
+

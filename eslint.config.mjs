@@ -12,7 +12,19 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    ".history/**",
+    "source/**",
+    "scripts/**",
   ]),
+  {
+    files: ["src/components/**/*.tsx"],
+    rules: {
+      // The original semantic anchors and fixed-size assets are intentionally
+      // retained to avoid changing the exported design and its CSS behaviour.
+      "@next/next/no-html-link-for-pages": "off",
+      "@next/next/no-img-element": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;

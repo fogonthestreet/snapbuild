@@ -1,0 +1,177 @@
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: calc(24 / 14.4 * 1vw) calc(16 / 14.4 * 1vw);
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: calc(8 / 14.4 * 1vw);
+}
+.field span {
+  color: #d0d0d4;
+  font-size: calc(14 / 14.4 * 1vw);
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #3a3a40;
+  border-radius: 10px;
+  outline: none;
+  padding: calc(14 / 14.4 * 1vw) calc(16 / 14.4 * 1vw);
+  color: #fff;
+  background: #242428;
+  font: inherit;
+  font-size: calc(15 / 14.4 * 1vw);
+}
+.field textarea {
+  resize: vertical;
+  min-height: calc(120 / 14.4 * 1vw);
+}
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #73737b;
+}
+.field select {
+  color: #b5b5bc;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: #ff6d3d;
+}
+.field input[aria-invalid="true"],
+.field select[aria-invalid="true"],
+.field textarea[aria-invalid="true"] {
+  border-color: #ff536d;
+}
+.field small,
+.consentError {
+  color: #ff7e8e;
+  font-size: calc(12 / 14.4 * 1vw);
+}
+.fullField {
+  grid-column: 1 / -1;
+}
+.consent {
+  display: flex;
+  gap: 10px;
+  margin-top: calc(24 / 14.4 * 1vw);
+  color: #898991;
+  font-size: calc(13 / 14.4 * 1vw);
+  cursor: pointer;
+}
+.consent input {
+  width: 16px;
+  height: 16px;
+  margin: 1px 0 0;
+  accent-color: #ff6d3d;
+}
+.consentError {
+  display: block;
+  margin-top: 8px;
+}
+.submitButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  margin-top: calc(28 / 14.4 * 1vw);
+  border: 0;
+  border-radius: 12px;
+  padding: calc(15 / 14.4 * 1vw) calc(18 / 14.4 * 1vw);
+  color: #111113;
+  background: linear-gradient(100deg, #ff7652, #ffb35d 52%, #c18bff);
+  font: inherit;
+  font-size: calc(15 / 14.4 * 1vw);
+  font-weight: 500;
+  cursor: pointer;
+}
+.submitButton:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+.submitButton span {
+  font-size: 20px;
+}
+.error {
+  animation: error-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes error-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .error {
+    animation: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .fields {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .fullField {
+    grid-column: auto;
+  }
+
+  .field {
+    gap: 8px;
+  }
+
+  .field span {
+    font-size: 14px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    min-height: 48px;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+
+  .field textarea {
+    min-height: 112px;
+  }
+
+  .field small,
+  .consentError {
+    font-size: 12px;
+  }
+
+  .consent {
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .consent input {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+  }
+
+  .submitButton {
+    width: 100%;
+    min-height: 50px;
+    margin-top: 20px;
+    padding: 13px 16px;
+    font-size: 15px;
+  }
+}

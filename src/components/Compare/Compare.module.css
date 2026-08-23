@@ -1,0 +1,1813 @@
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/4efb64c98564a485.woff2') format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/a19207ee16183cf9.woff2') format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/71a270ac7a117604.woff2') format("woff2");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/338e00cfcdd97ba5.woff2') format("woff2");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/75281c475ecb3a09.woff2') format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@layer components;
+
+@property --tw-duration {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-space-x-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-divide-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-leading {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-fraction {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ease {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-content {
+  syntax: "*";
+  inherits: false;
+  initial-value: "";
+}
+
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+.reveal.isVisible {
+	opacity: 1;
+	transform: none;
+}
+  @keyframes dds-marquee-scroll { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(var(--dds-marquee-loop-offset, -50%), 0, 0); } }
+
+  .ddsBenefit {
+    --dds-benefit-cols: 6;
+    background: var(--color-background, #f2f2f4);
+    color: var(--text-primary, #000);
+    font-family: var(--font-primary, "TT Commons Pro", sans-serif);
+    padding: calc(32 / 14.4 * 1vw) calc(40 / 14.4 * 1vw);
+    display: flex;
+    flex-direction: column;
+    gap: calc(40 / 14.4 * 1vw);
+  }
+  .ddsBenefitHeader {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: calc(20 / 14.4 * 1vw);
+    margin: 0;
+  }
+  .ddsBenefitTitle {
+    flex: 1;
+    margin: 0;
+    font-weight: 600;
+    color: var(--text-primary, #000);
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-1.25 / 14.4 * 1vw);
+  }
+  .ddsBenefitSubtitle {
+    margin: 0;
+    width: calc(310 / 14.4 * 1vw);
+    flex: 0 0 auto;
+    color: rgba(0, 0, 0, 0.60);
+    font-weight: 500;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+
+  .ddsBenefitScroll {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .ddsBenefitScroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .sdsCompareTable {
+    position: relative;
+    background: var(--foreground-primary, #fff);
+    border-radius: calc(20 / 14.4 * 1vw);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(var(--dds-benefit-cols), 1fr);
+    grid-auto-rows: calc(100 / 14.4 * 1vw);
+  }
+  .sdsCompareRow {
+    display: contents;
+  }
+
+  .sdsCompareBrandBorder {
+    position: absolute;
+    left: calc(100% / var(--dds-benefit-cols));
+    width: calc(100% / var(--dds-benefit-cols));
+    top: 0;
+    bottom: 0;
+    border-radius: calc(20 / 14.4 * 1vw);
+    padding: calc(2 / 14.4 * 1vw);
+    background: linear-gradient(135deg, #ff6d3d 0%, #ff6ca7 52%, #bb6dff 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+  .sdsCompareCell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(4 / 14.4 * 1vw);
+    padding-inline: calc(32 / 14.4 * 1vw);
+    font-weight: 500;
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+    color: var(--text-primary, #000);
+    text-align: center;
+
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+  .sdsCompareCellLabel {
+    justify-content: flex-start;
+    text-align: left;
+    font-weight: 600;
+  }
+
+  .sdsCompareCell:nth-child(3),
+  .sdsCompareCell:nth-child(4),
+  .sdsCompareCell:nth-child(5) {
+    border-right: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .sdsCompareRowHead .sdsCompareCell {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: calc(8 / 14.4 * 1vw);
+    font-weight: 600;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+    text-align: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .sdsCompareRowHead .sdsCompareCellLabel {
+    align-items: flex-start;
+    justify-content: center;
+    text-align: left;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.60);
+  }
+  .sdsCompareBrandname {
+    background: linear-gradient(55.14deg, #ff6d3d 0%, #ff6ca7 46.15%, #bb6dff 94.23%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+  .sdsCheck {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(24 / 14.4 * 1vw);
+    height: calc(24 / 14.4 * 1vw);
+    --fill-0: var(--text-primary, #000);
+  }
+  .sdsCheck > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  @media (max-width: 1023px) {
+    .ddsBenefit {
+      padding: calc(32 / 8.1 * 1vw) calc(20 / 8.1 * 1vw);
+      gap: calc(40 / 8.1 * 1vw);
+    }
+    .ddsBenefitHeader {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: calc(16 / 8.1 * 1vw);
+    }
+    .ddsBenefitTitle {
+      flex: 0 0 auto;
+      font-size: calc(52 / 8.1 * 1vw);
+      letter-spacing: calc(-1.25 / 8.1 * 1vw);
+    }
+    .ddsBenefitSubtitle {
+      width: auto;
+      font-size: calc(16 / 8.1 * 1vw);
+    }
+    .sdsCompareTable {
+      border-radius: calc(20 / 8.1 * 1vw);
+      grid-auto-rows: calc(100 / 8.1 * 1vw);
+    }
+    .sdsCompareBrandBorder {
+      border-radius: calc(20 / 8.1 * 1vw);
+      padding: calc(2 / 8.1 * 1vw);
+    }
+    .sdsCompareCell {
+      padding-inline: calc(14 / 8.1 * 1vw);
+      font-size: calc(14 / 8.1 * 1vw);
+    }
+    .sdsCompareCellLabel,
+    .sdsCompareCellNarrow {
+      padding-inline: calc(14 / 8.1 * 1vw);
+    }
+    .sdsCompareRowHead .sdsCompareCell {
+      font-size: calc(16 / 8.1 * 1vw);
+    }
+    .sdsCheck {
+      width: calc(24 / 8.1 * 1vw);
+      height: calc(24 / 8.1 * 1vw);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .ddsBenefit {
+      padding: calc(32 / 3.75 * 1vw) 0;
+      gap: calc(32 / 3.75 * 1vw);
+    }
+    .ddsBenefitHeader {
+      padding-inline: calc(16 / 3.75 * 1vw);
+    }
+    .ddsBenefitScroll {
+      padding-inline: calc(16 / 3.75 * 1vw);
+    }
+    .ddsBenefitHeader {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: calc(8 / 3.75 * 1vw);
+    }
+    .ddsBenefitTitle {
+      font-size: calc(32 / 3.75 * 1vw);
+      line-height: calc(40 / 32);
+      letter-spacing: calc(-1 / 3.75 * 1vw);
+    }
+    .ddsBenefitSubtitle {
+      width: auto;
+      font-size: calc(14 / 3.75 * 1vw);
+    }
+
+    .sdsCompareTable {
+      grid-template-columns: repeat(var(--dds-benefit-cols), calc(120 / 3.75 * 1vw));
+      grid-template-rows: calc(60 / 3.75 * 1vw) repeat(4, calc(72 / 3.75 * 1vw));
+
+      width: calc(720 / 3.75 * 1vw);
+      max-width: none;
+      border-radius: calc(20 / 3.75 * 1vw);
+    }
+    .sdsCompareBrandBorder {
+      border-radius: calc(20 / 3.75 * 1vw);
+      padding: calc(2 / 3.75 * 1vw);
+    }
+    .sdsCompareCell {
+      padding-inline: calc(14 / 3.75 * 1vw);
+      font-size: calc(12 / 3.75 * 1vw);
+      line-height: calc(14 / 12);
+    }
+    .sdsCompareCellLabel {
+      line-height: calc(16 / 12);
+    }
+    .sdsCompareRowHead .sdsCompareCell {
+      font-size: calc(14 / 3.75 * 1vw);
+      line-height: calc(20 / 14);
+    }
+    .sdsCheck {
+      width: calc(20 / 3.75 * 1vw);
+      height: calc(20 / 3.75 * 1vw);
+    }
+  }
+
+
+
+  .ddsBenefit {
+    --dds-benefit-cols: 6;
+    background: var(--color-background, #f2f2f4);
+    color: var(--text-primary, #000);
+    font-family: var(--font-primary, "TT Commons Pro", sans-serif);
+    padding: calc(32 / 14.4 * 1vw) calc(40 / 14.4 * 1vw);
+    display: flex;
+    flex-direction: column;
+    gap: calc(40 / 14.4 * 1vw);
+  }
+  .ddsBenefitHeader {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: calc(20 / 14.4 * 1vw);
+    margin: 0;
+  }
+  .ddsBenefitTitle {
+    flex: 1;
+    margin: 0;
+    font-weight: 600;
+    color: var(--text-primary, #000);
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-1.25 / 14.4 * 1vw);
+  }
+  .ddsBenefitSubtitle {
+    margin: 0;
+    width: calc(310 / 14.4 * 1vw);
+    flex: 0 0 auto;
+    color: rgba(0, 0, 0, 0.60);
+    font-weight: 500;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+
+  .ddsBenefitScroll {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .ddsBenefitScroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .sdsCompareTable {
+    position: relative;
+    background: var(--foreground-primary, #fff);
+    border-radius: calc(20 / 14.4 * 1vw);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(var(--dds-benefit-cols), 1fr);
+    grid-auto-rows: calc(100 / 14.4 * 1vw);
+  }
+  .sdsCompareRow {
+    display: contents;
+  }
+
+  .sdsCompareBrandBorder {
+    position: absolute;
+    left: calc(100% / var(--dds-benefit-cols));
+    width: calc(100% / var(--dds-benefit-cols));
+    top: 0;
+    bottom: 0;
+    border-radius: calc(20 / 14.4 * 1vw);
+    padding: calc(2 / 14.4 * 1vw);
+    background: linear-gradient(135deg, #ff6d3d 0%, #ff6ca7 52%, #bb6dff 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+  .sdsCompareCell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(4 / 14.4 * 1vw);
+    padding-inline: calc(32 / 14.4 * 1vw);
+    font-weight: 500;
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+    color: var(--text-primary, #000);
+    text-align: center;
+
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+  .sdsCompareCellLabel {
+    justify-content: flex-start;
+    text-align: left;
+    font-weight: 600;
+  }
+
+  .sdsCompareCell:nth-child(3),
+  .sdsCompareCell:nth-child(4),
+  .sdsCompareCell:nth-child(5) {
+    border-right: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .sdsCompareRowHead .sdsCompareCell {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: calc(8 / 14.4 * 1vw);
+    font-weight: 600;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+    text-align: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .sdsCompareRowHead .sdsCompareCellLabel {
+    align-items: flex-start;
+    justify-content: center;
+    text-align: left;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.60);
+  }
+  .sdsCompareBrandname {
+    background: linear-gradient(55.14deg, #ff6d3d 0%, #ff6ca7 46.15%, #bb6dff 94.23%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+  .sdsCheck {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(24 / 14.4 * 1vw);
+    height: calc(24 / 14.4 * 1vw);
+    --fill-0: var(--text-primary, #000);
+  }
+  .sdsCheck > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  @media (max-width: 1023px) {
+    .ddsBenefit {
+      padding: calc(32 / 8.1 * 1vw) calc(20 / 8.1 * 1vw);
+      gap: calc(40 / 8.1 * 1vw);
+    }
+    .ddsBenefitHeader {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: calc(16 / 8.1 * 1vw);
+    }
+    .ddsBenefitTitle {
+      flex: 0 0 auto;
+      font-size: calc(52 / 8.1 * 1vw);
+      letter-spacing: calc(-1.25 / 8.1 * 1vw);
+    }
+    .ddsBenefitSubtitle {
+      width: auto;
+      font-size: calc(16 / 8.1 * 1vw);
+    }
+    .sdsCompareTable {
+      border-radius: calc(20 / 8.1 * 1vw);
+      grid-auto-rows: calc(100 / 8.1 * 1vw);
+    }
+    .sdsCompareBrandBorder {
+      border-radius: calc(20 / 8.1 * 1vw);
+      padding: calc(2 / 8.1 * 1vw);
+    }
+    .sdsCompareCell {
+      padding-inline: calc(14 / 8.1 * 1vw);
+      font-size: calc(14 / 8.1 * 1vw);
+    }
+    .sdsCompareCellLabel,
+    .sdsCompareCellNarrow {
+      padding-inline: calc(14 / 8.1 * 1vw);
+    }
+    .sdsCompareRowHead .sdsCompareCell {
+      font-size: calc(16 / 8.1 * 1vw);
+    }
+    .sdsCheck {
+      width: calc(24 / 8.1 * 1vw);
+      height: calc(24 / 8.1 * 1vw);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .ddsBenefit {
+      padding: calc(32 / 3.75 * 1vw) 0;
+      gap: calc(32 / 3.75 * 1vw);
+    }
+    .ddsBenefitHeader {
+      padding-inline: calc(16 / 3.75 * 1vw);
+    }
+    .ddsBenefitScroll {
+      padding-inline: calc(16 / 3.75 * 1vw);
+    }
+    .ddsBenefitHeader {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: calc(8 / 3.75 * 1vw);
+    }
+    .ddsBenefitTitle {
+      font-size: calc(32 / 3.75 * 1vw);
+      line-height: calc(40 / 32);
+      letter-spacing: calc(-1 / 3.75 * 1vw);
+    }
+    .ddsBenefitSubtitle {
+      width: auto;
+      font-size: calc(14 / 3.75 * 1vw);
+    }
+
+    .sdsCompareTable {
+      grid-template-columns: repeat(var(--dds-benefit-cols), calc(120 / 3.75 * 1vw));
+      grid-template-rows: calc(60 / 3.75 * 1vw) repeat(4, calc(72 / 3.75 * 1vw));
+
+      width: calc(720 / 3.75 * 1vw);
+      max-width: none;
+      border-radius: calc(20 / 3.75 * 1vw);
+    }
+    .sdsCompareBrandBorder {
+      border-radius: calc(20 / 3.75 * 1vw);
+      padding: calc(2 / 3.75 * 1vw);
+    }
+    .sdsCompareCell {
+      padding-inline: calc(14 / 3.75 * 1vw);
+      font-size: calc(12 / 3.75 * 1vw);
+      line-height: calc(14 / 12);
+    }
+    .sdsCompareCellLabel {
+      line-height: calc(16 / 12);
+    }
+    .sdsCompareRowHead .sdsCompareCell {
+      font-size: calc(14 / 3.75 * 1vw);
+      line-height: calc(20 / 14);
+    }
+    .sdsCheck {
+      width: calc(20 / 3.75 * 1vw);
+      height: calc(20 / 3.75 * 1vw);
+    }
+  }
+
+
+
+
+  .ddsBenefit {
+    --dds-benefit-cols: 6;
+    background: var(--color-background, #f2f2f4);
+    color: var(--text-primary, #000);
+    font-family: var(--font-primary, "TT Commons Pro", sans-serif);
+    padding: calc(32 / 14.4 * 1vw) calc(40 / 14.4 * 1vw);
+    display: flex;
+    flex-direction: column;
+    gap: calc(40 / 14.4 * 1vw);
+  }
+  .ddsBenefitHeader {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: calc(20 / 14.4 * 1vw);
+    margin: 0;
+  }
+  .ddsBenefitTitle {
+    flex: 1;
+    margin: 0;
+    font-weight: 600;
+    color: var(--text-primary, #000);
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-1.25 / 14.4 * 1vw);
+  }
+  .ddsBenefitSubtitle {
+    margin: 0;
+    width: calc(310 / 14.4 * 1vw);
+    flex: 0 0 auto;
+    color: rgba(0, 0, 0, 0.60);
+    font-weight: 500;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+
+  .ddsBenefitScroll {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .ddsBenefitScroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .sdsCompareTable {
+    position: relative;
+    background: var(--foreground-primary, #fff);
+    border-radius: calc(20 / 14.4 * 1vw);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(var(--dds-benefit-cols), 1fr);
+    grid-auto-rows: calc(100 / 14.4 * 1vw);
+  }
+  .sdsCompareRow {
+    display: contents;
+  }
+
+  .sdsCompareBrandBorder {
+    position: absolute;
+    left: calc(100% / var(--dds-benefit-cols));
+    width: calc(100% / var(--dds-benefit-cols));
+    top: 0;
+    bottom: 0;
+    border-radius: calc(20 / 14.4 * 1vw);
+    padding: calc(2 / 14.4 * 1vw);
+    background: linear-gradient(135deg, #ff6d3d 0%, #ff6ca7 52%, #bb6dff 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+  .sdsCompareCell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(4 / 14.4 * 1vw);
+    padding-inline: calc(32 / 14.4 * 1vw);
+    font-weight: 500;
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+    color: var(--text-primary, #000);
+    text-align: center;
+
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+  .sdsCompareCellLabel {
+    justify-content: flex-start;
+    text-align: left;
+    font-weight: 600;
+  }
+
+  .sdsCompareCell:nth-child(3),
+  .sdsCompareCell:nth-child(4),
+  .sdsCompareCell:nth-child(5) {
+    border-right: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .sdsCompareRowHead .sdsCompareCell {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: calc(8 / 14.4 * 1vw);
+    font-weight: 600;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+    text-align: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .sdsCompareRowHead .sdsCompareCellLabel {
+    align-items: flex-start;
+    justify-content: center;
+    text-align: left;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.60);
+  }
+  .sdsCompareBrandname {
+    background: linear-gradient(55.14deg, #ff6d3d 0%, #ff6ca7 46.15%, #bb6dff 94.23%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+  .sdsCheck {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(24 / 14.4 * 1vw);
+    height: calc(24 / 14.4 * 1vw);
+    --fill-0: var(--text-primary, #000);
+  }
+  .sdsCheck > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  @media (max-width: 1023px) {
+    .ddsBenefit {
+      padding: calc(32 / 8.1 * 1vw) calc(20 / 8.1 * 1vw);
+      gap: calc(40 / 8.1 * 1vw);
+    }
+    .ddsBenefitHeader {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: calc(16 / 8.1 * 1vw);
+    }
+    .ddsBenefitTitle {
+      flex: 0 0 auto;
+      font-size: calc(52 / 8.1 * 1vw);
+      letter-spacing: calc(-1.25 / 8.1 * 1vw);
+    }
+    .ddsBenefitSubtitle {
+      width: auto;
+      font-size: calc(16 / 8.1 * 1vw);
+    }
+    .sdsCompareTable {
+      border-radius: calc(20 / 8.1 * 1vw);
+      grid-auto-rows: calc(100 / 8.1 * 1vw);
+    }
+    .sdsCompareBrandBorder {
+      border-radius: calc(20 / 8.1 * 1vw);
+      padding: calc(2 / 8.1 * 1vw);
+    }
+    .sdsCompareCell {
+      padding-inline: calc(14 / 8.1 * 1vw);
+      font-size: calc(14 / 8.1 * 1vw);
+    }
+    .sdsCompareCellLabel,
+    .sdsCompareCellNarrow {
+      padding-inline: calc(14 / 8.1 * 1vw);
+    }
+    .sdsCompareRowHead .sdsCompareCell {
+      font-size: calc(16 / 8.1 * 1vw);
+    }
+    .sdsCheck {
+      width: calc(24 / 8.1 * 1vw);
+      height: calc(24 / 8.1 * 1vw);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .ddsBenefit {
+      padding: calc(32 / 3.75 * 1vw) 0;
+      gap: calc(32 / 3.75 * 1vw);
+    }
+    .ddsBenefitHeader {
+      padding-inline: calc(16 / 3.75 * 1vw);
+    }
+    .ddsBenefitScroll {
+      padding-inline: calc(16 / 3.75 * 1vw);
+    }
+    .ddsBenefitHeader {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: calc(8 / 3.75 * 1vw);
+    }
+    .ddsBenefitTitle {
+      font-size: calc(32 / 3.75 * 1vw);
+      line-height: calc(40 / 32);
+      letter-spacing: calc(-1 / 3.75 * 1vw);
+    }
+    .ddsBenefitSubtitle {
+      width: auto;
+      font-size: calc(14 / 3.75 * 1vw);
+    }
+
+    .sdsCompareTable {
+      grid-template-columns: repeat(var(--dds-benefit-cols), calc(120 / 3.75 * 1vw));
+      grid-template-rows: calc(60 / 3.75 * 1vw) repeat(4, calc(72 / 3.75 * 1vw));
+
+      width: calc(720 / 3.75 * 1vw);
+      max-width: none;
+      border-radius: calc(20 / 3.75 * 1vw);
+    }
+    .sdsCompareBrandBorder {
+      border-radius: calc(20 / 3.75 * 1vw);
+      padding: calc(2 / 3.75 * 1vw);
+    }
+    .sdsCompareCell {
+      padding-inline: calc(14 / 3.75 * 1vw);
+      font-size: calc(12 / 3.75 * 1vw);
+      line-height: calc(14 / 12);
+    }
+    .sdsCompareCellLabel {
+      line-height: calc(16 / 12);
+    }
+    .sdsCompareRowHead .sdsCompareCell {
+      font-size: calc(14 / 3.75 * 1vw);
+      line-height: calc(20 / 14);
+    }
+    .sdsCheck {
+      width: calc(20 / 3.75 * 1vw);
+      height: calc(20 / 3.75 * 1vw);
+    }
+  }.ddsBenefitHeader{max-width:100%}.ddsBenefitSubtitle{flex-shrink:1;min-width:0}.ddsCookie.isVisible{opacity:1;transform:translateY(0);pointer-events:auto}
+
+@media (max-width:767px){.sdsCompareTable{grid-template-rows:minmax(calc(60 / 3.75 * 1vw),auto) repeat(4,minmax(calc(72 / 3.75 * 1vw),auto))}}
+
+@keyframes hero-copy-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes hero-media-enter {
+  from { opacity: 0; transform: translateY(46px) scale(0.975); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes logo-reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+:global(
+#compare) .ddsBenefitTitle {
+  font-weight: 500 !important;
+}
+
+@media (max-width: 1023px) {
+
+  /* The menu is toggled with display, which can't transition — so the panel and
+     its children animate instead. Going display:none -> flex replays them. */
+}
+
+@keyframes dds-menu-panel-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes dds-menu-item-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-menu-cta-in {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-next {
+  from { opacity: 0; transform: translateX(24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-prev {
+  from { opacity: 0; transform: translateX(-24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 767px) {
+
+  :global(
+  #compare) .ddsBenefitSubtitle {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0;
+  }
+
+  /* Vertical scrolling stays with the browser; the horizontal axis is used to
+     page through the slides. */
+
+  :global(#compare) .ddsBenefitScroll {
+    --dds-compare-divider: #f0f0f0;
+    position: relative;
+    isolation: isolate;
+    padding-inline: 0;
+    background-color: #fff;
+  }
+
+  :global(#compare) .sdsCompareTable {
+    overflow: visible;
+    border-radius: 0;
+    background-color: #fff;
+    grid-template-columns: calc(90 / 3.75 * 1vw) calc(100 / 3.75 * 1vw) repeat(3, calc(120 / 3.75 * 1vw)) calc(140 / 3.75 * 1vw);
+    /* Match the surface to the sum of its tracks. The exported 720px width
+       leaves a 30px empty phase after the final column. */
+    width: calc(690 / 3.75 * 1vw);
+  }
+
+  :global(#compare) .sdsCompareCell {
+    background-color: #fff;
+  }
+
+  /* The exported dividers use alpha. Under the sticky columns that exposes
+     the moving cells and makes one divider look doubled while scrolling. */
+  :global(#compare) .sdsCompareCell:nth-child(3),:global(
+  #compare) .sdsCompareCell:nth-child(4),:global(
+  #compare) .sdsCompareCell:nth-child(5) {
+    border-right-color: var(--dds-compare-divider);
+  }
+
+  :global(#compare) .sdsCompareRowHead .sdsCompareCell {
+    border-bottom-color: var(--dds-compare-divider);
+  }
+
+  :global(#compare) .sdsCompareRowHead .sdsCompareCellLabel > * {
+    visibility: hidden;
+  }
+
+  :global(#compare) .sdsCompareBrandBorder {
+    display: none;
+  }
+
+  :global(#compare) .sdsCompareRow > .sdsCompareCell:nth-child(1),:global(
+  #compare) .sdsCompareRow > .sdsCompareCell:nth-child(2) {
+    position: sticky;
+    z-index: 3;
+    background-color: #fff;
+    background-clip: padding-box;
+    isolation: isolate;
+  }
+
+  :global(#compare) .sdsCompareRow > .sdsCompareCell:nth-child(1) {
+    left: 0;
+  }
+
+  :global(#compare) .sdsCompareRow > .sdsCompareCell:nth-child(2) {
+    left: calc(90 / 3.75 * 1vw);
+    border-inline: calc(2 / 3.75 * 1vw) solid transparent;
+    background-image:
+      linear-gradient(#fff, #fff),
+      linear-gradient(180deg, #ff6d3d 0%, #ff6ca7 52%, #bb6dff 100%);
+    background-origin: padding-box, border-box;
+    background-clip: padding-box, border-box;
+    background-repeat: no-repeat, no-repeat;
+    /* Row heights are fixed (60 head + 4 × 72), so the border gradient is drawn once
+       at full column height and each row shows its own vertical slice of it —
+       avoids the gradient restarting per-row (striped look). */
+    background-size: 100% 100%, 100% calc(348 / 3.75 * 1vw);
+    background-position: 0 0, 0 0;
+  }
+
+  :global(#compare) .sdsCompareRowHead + .sdsCompareRow > .sdsCompareCell:nth-child(2) {
+    background-position: 0 0, 0 calc(-60 / 3.75 * 1vw);
+  }
+
+  :global(#compare) .sdsCompareRowHead + .sdsCompareRow + .sdsCompareRow > .sdsCompareCell:nth-child(2) {
+    background-position: 0 0, 0 calc(-132 / 3.75 * 1vw);
+  }
+
+  :global(#compare) .sdsCompareRowHead + .sdsCompareRow + .sdsCompareRow + .sdsCompareRow > .sdsCompareCell:nth-child(2) {
+    background-position: 0 0, 0 calc(-204 / 3.75 * 1vw);
+  }
+
+  :global(#compare) .sdsCompareRowHead + .sdsCompareRow + .sdsCompareRow + .sdsCompareRow + .sdsCompareRow > .sdsCompareCell:nth-child(2) {
+    background-position: 0 0, 0 calc(-276 / 3.75 * 1vw);
+  }
+
+  :global(#compare) .sdsCompareRowHead > .sdsCompareCell:nth-child(1),:global(
+  #compare) .sdsCompareRowHead > .sdsCompareCell:nth-child(2) {
+    z-index: 4;
+  }
+
+  :global(#compare) .sdsCompareRowHead > .sdsCompareCell:nth-child(2) {
+    border-top: calc(2 / 3.75 * 1vw) solid transparent;
+    border-bottom: none;
+    border-radius: calc(20 / 3.75 * 1vw) calc(20 / 3.75 * 1vw) 0 0;
+  }
+
+  :global(#compare) .sdsCompareRowHead > .sdsCompareCell:nth-child(2)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    background: var(--dds-compare-divider);
+    z-index: 1;
+  }
+
+  :global(#compare) .sdsCompareRow:last-child > .sdsCompareCell:nth-child(2) {
+    border-bottom: calc(2 / 3.75 * 1vw) solid transparent;
+    border-radius: 0 0 calc(20 / 3.75 * 1vw) calc(20 / 3.75 * 1vw);
+  }
+}
+
+/* The step-2 render is a centred object, so the mobile 2/1 and tablet 1/1 crops
+   cut it off. It ships per-breakpoint reframes instead; `display: contents`
+   keeps the <img> laid out exactly as the unwrapped siblings. */
+
+/* Keep one static, contained logo group outside the mobile marquee layout. */
+
+@keyframes dds-btn-text-sweep {
+  from {
+    background-position: 100% 50%;
+  }
+  to {
+    background-position: 0% 50%;
+  }
+}
+@keyframes dds-btn-text-shine {
+  from {
+    background-position: 100% 50%, 0% 50%;
+  }
+  to {
+    background-position: 0% 50%, 0% 50%;
+  }
+}
+
+.ddsReveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.ddsReveal.isVisible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ddsReveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+:global(
+#compare) .ddsBenefitHeader {
+  gap: calc(8 / 14.4 * 1vw);
+}
+:global(#compare) .ddsBenefitTitle {
+  flex: none;
+  font-weight: 500;
+}
+@keyframes cta-blob-a {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(26%, 30%) scale(1.4);
+  }
+}
+@keyframes cta-blob-b {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-26%, -25%) scale(1.35);
+  }
+}
+@keyframes cta-shine {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate(-18%, 18%) scale(1.15);
+    opacity: 0.8;
+  }
+}
+@media (max-width: 1023px) {
+  :global(
+  #compare) .ddsBenefitHeader {
+    gap: calc(8 / 8.1 * 1vw);
+  }
+}
+@media (max-width: 767px) {
+  :global(
+  #compare) .ddsBenefitHeader {
+    gap: calc(8 / 3.75 * 1vw);
+  }
+}
+@media(max-width:1023px){
+
+.ddsMarquee.isVisible .ddsMarqueeTrack[data-marquee-built]{animation-play-state:running}
+}
+.ddsLightbox.isVisible { opacity: 1; }
+/* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+/* Pinning body (rather than overflow:hidden on html) keeps the page from
+   losing its scroll offset while the lightbox is open. */
+
+
+/* Generated by scripts/build-large-screen-css.mjs — do not edit by hand.
+   Run `npm run build` (or `node scripts/build-large-screen-css.mjs`) to refresh.
+
+   Keeps the 1440px desktop design coherent from 1440px up to 5K.
+   1440–2560px  the scale stays fluid — plain-px values are converted
+                    so they grow with the vw ones instead of lagging behind.
+   2560px and up   frozen at 1.7777777777777777x the authored design, page centred. */
+
+@media (min-width: 1440px) and (max-width: 2559.98px) {
+  .ddsBenefit {
+    padding: calc(32 / 14.4 * 1vw) calc(40 / 14.4 * 1vw);
+    gap: calc(40 / 14.4 * 1vw);
+  }
+  .ddsBenefitHeader {
+    gap: calc(20 / 14.4 * 1vw);
+    margin: 0;
+  }
+  .ddsBenefitTitle {
+    margin: 0;
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-1.25 / 14.4 * 1vw);
+  }
+  .ddsBenefitSubtitle {
+    margin: 0;
+    width: calc(310 / 14.4 * 1vw);
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .sdsCompareTable {
+    border-radius: calc(20 / 14.4 * 1vw);
+  }
+  .sdsCompareBrandBorder {
+    left: calc(100% / var(--dds-benefit-cols));
+    width: calc(100% / var(--dds-benefit-cols));
+    top: 0;
+    bottom: 0;
+    border-radius: calc(20 / 14.4 * 1vw);
+    padding: calc(2 / 14.4 * 1vw);
+  }
+  .sdsCompareCell {
+    gap: calc(4 / 14.4 * 1vw);
+    padding-inline: calc(32 / 14.4 * 1vw);
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+  }
+  .sdsCompareRowHead .sdsCompareCell {
+    gap: calc(8 / 14.4 * 1vw);
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .sdsCheck {
+    width: calc(24 / 14.4 * 1vw);
+    height: calc(24 / 14.4 * 1vw);
+  }
+  .sdsCheck > img {
+    width: 100%;
+    height: 100%;
+  }
+  .ddsBenefit {
+    padding: calc(32 / 14.4 * 1vw) calc(40 / 14.4 * 1vw);
+    gap: calc(40 / 14.4 * 1vw);
+  }
+  .ddsBenefitHeader {
+    gap: calc(20 / 14.4 * 1vw);
+    margin: 0;
+  }
+  .ddsBenefitTitle {
+    margin: 0;
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-1.25 / 14.4 * 1vw);
+  }
+  .ddsBenefitSubtitle {
+    margin: 0;
+    width: calc(310 / 14.4 * 1vw);
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .sdsCompareTable {
+    border-radius: calc(20 / 14.4 * 1vw);
+  }
+  .sdsCompareBrandBorder {
+    left: calc(100% / var(--dds-benefit-cols));
+    width: calc(100% / var(--dds-benefit-cols));
+    top: 0;
+    bottom: 0;
+    border-radius: calc(20 / 14.4 * 1vw);
+    padding: calc(2 / 14.4 * 1vw);
+  }
+  .sdsCompareCell {
+    gap: calc(4 / 14.4 * 1vw);
+    padding-inline: calc(32 / 14.4 * 1vw);
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+  }
+  .sdsCompareRowHead .sdsCompareCell {
+    gap: calc(8 / 14.4 * 1vw);
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .sdsCheck {
+    width: calc(24 / 14.4 * 1vw);
+    height: calc(24 / 14.4 * 1vw);
+  }
+  .sdsCheck > img {
+    width: 100%;
+    height: 100%;
+  }
+  .ddsBenefit {
+    padding: calc(32 / 14.4 * 1vw) calc(40 / 14.4 * 1vw);
+    gap: calc(40 / 14.4 * 1vw);
+  }
+  .ddsBenefitHeader {
+    gap: calc(20 / 14.4 * 1vw);
+    margin: 0;
+  }
+  .ddsBenefitTitle {
+    margin: 0;
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-1.25 / 14.4 * 1vw);
+  }
+  .ddsBenefitSubtitle {
+    margin: 0;
+    width: calc(310 / 14.4 * 1vw);
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .sdsCompareTable {
+    border-radius: calc(20 / 14.4 * 1vw);
+  }
+  .sdsCompareBrandBorder {
+    left: calc(100% / var(--dds-benefit-cols));
+    width: calc(100% / var(--dds-benefit-cols));
+    top: 0;
+    bottom: 0;
+    border-radius: calc(20 / 14.4 * 1vw);
+    padding: calc(2 / 14.4 * 1vw);
+  }
+  .sdsCompareCell {
+    gap: calc(4 / 14.4 * 1vw);
+    padding-inline: calc(32 / 14.4 * 1vw);
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+  }
+  .sdsCompareRowHead .sdsCompareCell {
+    gap: calc(8 / 14.4 * 1vw);
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .sdsCheck {
+    width: calc(24 / 14.4 * 1vw);
+    height: calc(24 / 14.4 * 1vw);
+  }
+  .sdsCheck > img {
+    width: 100%;
+    height: 100%;
+  }
+  .ddsBenefitHeader {
+    max-width: 100%;
+  }
+  .ddsBenefitSubtitle {
+    min-width: 0;
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  :global(
+#compare) .ddsBenefitHeader {
+    gap: calc(8 / 14.4 * 1vw);
+  }
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+}
+
+@media (min-width: 2560px) {
+  /* Stop the page itself from stretching; html keeps painting the page colour
+     in the gutters, so the frame reads as intentional margin. */
+
+  /* The header is fixed, so it sits outside the centred body and needs the
+     same frame applied to itself. */
+  .ddsBenefit {
+    padding: 56.889px 71.111px;
+    gap: 71.111px;
+  }
+  .ddsBenefitHeader {
+    gap: 35.556px;
+    margin: 0;
+  }
+  .ddsBenefitTitle {
+    margin: 0;
+    font-size: 92.444px;
+    line-height: calc(64 / 52);
+    letter-spacing: -2.222px;
+  }
+  .ddsBenefitSubtitle {
+    margin: 0;
+    width: 551.111px;
+    font-size: 28.444px;
+    line-height: calc(24 / 16);
+  }
+  .sdsCompareTable {
+    border-radius: 35.556px;
+    grid-auto-rows: 177.778px;
+  }
+  .sdsCompareBrandBorder {
+    left: calc(100% / var(--dds-benefit-cols));
+    width: calc(100% / var(--dds-benefit-cols));
+    top: 0;
+    bottom: 0;
+    border-radius: 35.556px;
+    padding: 3.556px;
+  }
+  .sdsCompareCell {
+    gap: 7.111px;
+    padding-inline: 56.889px;
+    font-size: 24.889px;
+    line-height: calc(20 / 14);
+  }
+  .sdsCompareRowHead .sdsCompareCell {
+    gap: 14.222px;
+    font-size: 28.444px;
+    line-height: calc(24 / 16);
+  }
+  .sdsCheck {
+    width: 42.667px;
+    height: 42.667px;
+  }
+  .sdsCheck > img {
+    width: 100%;
+    height: 100%;
+  }
+  .ddsBenefit {
+    padding: 56.889px 71.111px;
+    gap: 71.111px;
+  }
+  .ddsBenefitHeader {
+    gap: 35.556px;
+    margin: 0;
+  }
+  .ddsBenefitTitle {
+    margin: 0;
+    font-size: 92.444px;
+    line-height: calc(64 / 52);
+    letter-spacing: -2.222px;
+  }
+  .ddsBenefitSubtitle {
+    margin: 0;
+    width: 551.111px;
+    font-size: 28.444px;
+    line-height: calc(24 / 16);
+  }
+  .sdsCompareTable {
+    border-radius: 35.556px;
+    grid-auto-rows: 177.778px;
+  }
+  .sdsCompareBrandBorder {
+    left: calc(100% / var(--dds-benefit-cols));
+    width: calc(100% / var(--dds-benefit-cols));
+    top: 0;
+    bottom: 0;
+    border-radius: 35.556px;
+    padding: 3.556px;
+  }
+  .sdsCompareCell {
+    gap: 7.111px;
+    padding-inline: 56.889px;
+    font-size: 24.889px;
+    line-height: calc(20 / 14);
+  }
+  .sdsCompareRowHead .sdsCompareCell {
+    gap: 14.222px;
+    font-size: 28.444px;
+    line-height: calc(24 / 16);
+  }
+  .sdsCheck {
+    width: 42.667px;
+    height: 42.667px;
+  }
+  .sdsCheck > img {
+    width: 100%;
+    height: 100%;
+  }
+  .ddsBenefit {
+    padding: 56.889px 71.111px;
+    gap: 71.111px;
+  }
+  .ddsBenefitHeader {
+    gap: 35.556px;
+    margin: 0;
+  }
+  .ddsBenefitTitle {
+    margin: 0;
+    font-size: 92.444px;
+    line-height: calc(64 / 52);
+    letter-spacing: -2.222px;
+  }
+  .ddsBenefitSubtitle {
+    margin: 0;
+    width: 551.111px;
+    font-size: 28.444px;
+    line-height: calc(24 / 16);
+  }
+  .sdsCompareTable {
+    border-radius: 35.556px;
+    grid-auto-rows: 177.778px;
+  }
+  .sdsCompareBrandBorder {
+    left: calc(100% / var(--dds-benefit-cols));
+    width: calc(100% / var(--dds-benefit-cols));
+    top: 0;
+    bottom: 0;
+    border-radius: 35.556px;
+    padding: 3.556px;
+  }
+  .sdsCompareCell {
+    gap: 7.111px;
+    padding-inline: 56.889px;
+    font-size: 24.889px;
+    line-height: calc(20 / 14);
+  }
+  .sdsCompareRowHead .sdsCompareCell {
+    gap: 14.222px;
+    font-size: 28.444px;
+    line-height: calc(24 / 16);
+  }
+  .sdsCheck {
+    width: 42.667px;
+    height: 42.667px;
+  }
+  .sdsCheck > img {
+    width: 100%;
+    height: 100%;
+  }
+  .ddsBenefitHeader {
+    max-width: 100%;
+  }
+  .ddsBenefitSubtitle {
+    min-width: 0;
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  :global(
+#compare) .ddsBenefitHeader {
+    gap: 14.222px;
+  }
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+
+  /* Hand-written, kept last so it wins over the generated rules above.
+
+     The hero gradient is the one element that should not stop at the frame —
+     it runs to the screen edges, inset only by the hero's own padding. Negative
+     inline margins pull it back out of the centred body; the content column
+     keeps the frame so the headline stays where it was designed.
+     overflow-x:clip absorbs the classic-scrollbar overhang of 100vw without
+     creating a scroll container, so the fixed header is unaffected. */
+}
+
+.compare { --Compare-module: initial; }
+.ddsCompare { --Compare-module: initial; }
+.ddsBenefit { --Compare-module: initial; }
+.ddsReveal { --Compare-module: initial; }
+.isVisible { --Compare-module: initial; }
+.ddsBenefitHeader { --Compare-module: initial; }
+.ddsBenefitTitle { --Compare-module: initial; }
+.ddsBenefitSubtitle { --Compare-module: initial; }
+.ddsBenefitScroll { --Compare-module: initial; }
+.sdsCompareTable { --Compare-module: initial; }
+.sdsCompareBrandBorder { --Compare-module: initial; }
+.sdsCompareRow { --Compare-module: initial; }
+.sdsCompareRowHead { --Compare-module: initial; }
+.sdsCompareCell { --Compare-module: initial; }
+.sdsCompareCellLabel { --Compare-module: initial; }
+.sdsCompareBrandname { --Compare-module: initial; }
+.sdsCompareCellNarrow { --Compare-module: initial; }
+.sdsCheck { --Compare-module: initial; }

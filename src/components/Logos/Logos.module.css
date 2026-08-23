@@ -1,0 +1,831 @@
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/4efb64c98564a485.woff2') format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/a19207ee16183cf9.woff2') format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/71a270ac7a117604.woff2') format("woff2");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/338e00cfcdd97ba5.woff2') format("woff2");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/75281c475ecb3a09.woff2') format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@layer components;
+
+@property --tw-duration {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-space-x-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-divide-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-leading {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-fraction {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ease {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-content {
+  syntax: "*";
+  inherits: false;
+  initial-value: "";
+}
+
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+.ddsMarquee { background: var(--color-background, #000); font-family: var(--font-primary, "Satoshi Variable", sans-serif); display: flex; flex-direction: column; gap: calc(24 / 14.4 * 1vw); padding:}
+  .ddsMarqueeEyebrow { margin: 0; padding: 0 calc(40 / 14.4 * 1vw); text-align: center; color: var(--text-tertiary, rgba(255,255,255,0.6)); font-weight: 400; font-size: calc(16 / 14.4 * 1vw); line-height: 1.5; letter-spacing: calc(-0.5 / 14.4 * 1vw); }
+
+  .ddsMarqueeTrack { display: flex; align-items: center; justify-content: center; gap: calc(107 / 14.4 * 1vw); padding: 0 calc(40 / 14.4 * 1vw); overflow-x: auto; scrollbar-width: none; }
+  .ddsMarqueeTrack::-webkit-scrollbar { display: none; }
+  .ddsMarqueeItem { flex: 0 0 auto; height: calc(37 / 14.4 * 1vw); color: var(--text-primary, #1c1c1f); --fill-0: #1c1c1f; }
+  .ddsMarqueeItem img { display: block; width: auto; height: 100%; }
+  @media (max-width: 1023px) {
+    .ddsMarquee { gap: calc(24 / 8.1 * 1vw);}
+    .ddsMarqueeEyebrow { padding: 0 calc(20 / 8.1 * 1vw); font-size: calc(16 / 8.1 * 1vw); letter-spacing: calc(-0.5 / 8.1 * 1vw); }
+
+    .ddsMarqueeTrack { gap: calc(74 / 8.1 * 1vw); padding: 0 calc(20 / 8.1 * 1vw); }
+    .ddsMarqueeItem { height: calc(37 / 8.1 * 1vw); }
+    .ddsMarqueeItem:nth-child(n+5) { display: none; }
+    .ddsMarqueeItem3 { order: 2; }
+    .ddsMarqueeItem4 { order: 3; }
+  }
+  @media (max-width: 767px) {
+    .ddsMarquee { gap: calc(16 / 3.75 * 1vw); overflow: hidden; }
+    .ddsMarqueeEyebrow { padding: 0 calc(16 / 3.75 * 1vw); font-size: calc(14 / 3.75 * 1vw); line-height: 1.4286; letter-spacing: 0; }
+    .ddsMarqueeItem { height: calc(28 / 3.75 * 1vw); margin: 0 calc(20 / 3.75 * 1vw); order: 0; }
+
+    .ddsMarqueeItem:nth-child(n+5) { display: flex; }
+
+    .ddsMarqueeTrack { gap: 0; padding: 0; margin: 0; width: max-content; max-width: none; justify-content: flex-start; overflow: visible; animation: dds-marquee-scroll var(--dds-marquee-duration, 28s) linear infinite; }
+    .ddsMarqueeContent { display: flex; align-items: center; flex: 0 0 auto; }
+  }
+  @keyframes dds-marquee-scroll { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(var(--dds-marquee-loop-offset, -50%), 0, 0); } }
+  @media (prefers-reduced-motion: reduce) { .ddsMarqueeTrack { animation: none; } }:global(#logos) .ddsMarqueeEyebrow{order:2}@media (max-width:767px){.ddsMarqueeTrack{column-gap:0}}
+
+@keyframes hero-copy-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes hero-media-enter {
+  from { opacity: 0; transform: translateY(46px) scale(0.975); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (min-width: 768px) {
+  :global(#logos) .ddsMarqueeItem {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  :global(#logos[data-scroll-reveal-visible="true"]) .ddsMarqueeItem {
+    animation: logo-reveal 520ms var(--motion-ease) both;
+    animation-delay: calc(var(--logo-index, 0) * 90ms);
+  }
+}
+
+@keyframes logo-reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  :global(#logos) .ddsMarqueeItem {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
+
+@media (max-width: 1023px) {
+
+  /* The menu is toggled with display, which can't transition — so the panel and
+     its children animate instead. Going display:none -> flex replays them. */
+}
+
+@keyframes dds-menu-panel-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes dds-menu-item-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-menu-cta-in {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-next {
+  from { opacity: 0; transform: translateX(24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-prev {
+  from { opacity: 0; transform: translateX(-24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 767px) {
+
+  :global(#logos).ddsMarquee {
+    gap: calc(24 / 3.75 * 1vw);
+  }
+
+  :global(#logos) .ddsMarqueeContent,:global(
+  #logos) .ddsMarqueeItem {
+    align-items: flex-end;
+  }
+
+  :global(#logos) .ddsMarqueeItem10 img {
+    width: calc(100 / 3.75 * 1vw);
+    height: auto;
+  }
+
+  /* Vertical scrolling stays with the browser; the horizontal axis is used to
+     page through the slides. */
+
+  /* The exported dividers use alpha. Under the sticky columns that exposes
+     the moving cells and makes one divider look doubled while scrolling. */
+}
+
+/* The step-2 render is a centred object, so the mobile 2/1 and tablet 1/1 crops
+   cut it off. It ships per-breakpoint reframes instead; `display: contents`
+   keeps the <img> laid out exactly as the unwrapped siblings. */
+
+/* Keep one static, contained logo group outside the mobile marquee layout. */
+@media (min-width: 768px) {
+
+  :global(#logos) .ddsMarqueeTrack {
+    align-self: auto;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    overflow: hidden;
+    animation: none !important;
+    transform: none !important;
+  }
+
+  :global(#logos) .ddsMarqueeContent {
+    display: contents;
+  }
+
+  :global(#logos) .ddsMarqueeContent[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+@keyframes dds-btn-text-sweep {
+  from {
+    background-position: 100% 50%;
+  }
+  to {
+    background-position: 0% 50%;
+  }
+}
+@keyframes dds-btn-text-shine {
+  from {
+    background-position: 100% 50%, 0% 50%;
+  }
+  to {
+    background-position: 0% 50%, 0% 50%;
+  }
+}
+
+.ddsReveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.ddsReveal.isVisible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ddsReveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+@keyframes cta-blob-a {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(26%, 30%) scale(1.4);
+  }
+}
+@keyframes cta-blob-b {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-26%, -25%) scale(1.35);
+  }
+}
+@keyframes cta-shine {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate(-18%, 18%) scale(1.15);
+    opacity: 0.8;
+  }
+}
+
+
+
+.ddsMarqueeItem{--h:calc(37 / 14.4 * 1vw);--k:1;height:calc(var(--h) * var(--k));display:flex;align-items:flex-end;justify-content:center}
+.ddsMarqueeItem3{--k:0.5946}
+.ddsMarqueeItem4{--k:0.8649}
+.ddsMarqueeItem7{--k:0.7005}
+.ddsMarqueeItem8{--k:1.1116}
+.ddsMarqueeItem10{--k:0.6511}
+
+.ddsMarqueeItem3 img{width:calc(100.85 / 37 * var(--h))}
+.ddsMarqueeItem4 img{width:calc(43.44 / 37 * var(--h))}
+.ddsMarqueeItem7 img{width:calc(102.19 / 37 * var(--h))}
+.ddsMarqueeItem8 img{width:calc(113.58 / 37 * var(--h))}
+.ddsMarqueeItem10 img{width:calc(106.09 / 37 * var(--h))}
+
+.ddsMarqueeTrack{align-items:flex-end;overflow:visible}
+.ddsMarqueeContent{display:contents}
+.ddsMarqueeContent[aria-hidden="true"]{display:none}
+@media(max-width:1023px){
+
+.ddsMarquee{overflow:hidden}
+.ddsMarqueeItem{--h:calc(37 / 8.1 * 1vw);margin:0;order:0}
+.ddsMarqueeItem:nth-child(n+5){display:flex}
+.ddsMarqueeContent,.ddsMarqueeContent[aria-hidden="true"]{display:flex;align-items:flex-end;flex:0 0 auto;gap:var(--dds-marquee-gap)}
+.ddsMarqueeTrack{--dds-marquee-gap:calc(48 / 8.1 * 1vw);--dds-marquee-half-gap:calc(24 / 8.1 * 1vw);--dds-marquee-loop-offset:calc(-50% - var(--dds-marquee-half-gap));align-self:flex-start;gap:var(--dds-marquee-gap);padding:0;margin:0;width:max-content;max-width:none;justify-content:flex-start;animation:dds-marquee-scroll var(--dds-marquee-duration) linear infinite}
+
+.ddsMarqueeTrack{--dds-marquee-duration:15.5s;animation-duration:15.5s;animation-play-state:paused}
+
+:global(#logos[data-scroll-reveal-visible="true"]) .ddsMarqueeTrack[data-marquee-built]{animation-play-state:running}
+}
+@media(max-width:767px){
+.ddsMarqueeItem{--h:calc(28 / 3.75 * 1vw)}
+
+.ddsMarqueeTrack{--dds-marquee-gap:calc(40 / 3.75 * 1vw);--dds-marquee-half-gap:calc(20 / 3.75 * 1vw);--dds-marquee-loop-offset:calc(-50% - var(--dds-marquee-half-gap));--dds-marquee-duration:12.1s;animation-duration:12.1s}
+}
+@media(prefers-reduced-motion:reduce){.ddsMarqueeTrack{animation:none!important}}
+/* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+/* Pinning body (rather than overflow:hidden on html) keeps the page from
+   losing its scroll offset while the lightbox is open. */
+
+
+/* Generated by scripts/build-large-screen-css.mjs — do not edit by hand.
+   Run `npm run build` (or `node scripts/build-large-screen-css.mjs`) to refresh.
+
+   Keeps the 1440px desktop design coherent from 1440px up to 5K.
+   1440–2560px  the scale stays fluid — plain-px values are converted
+                    so they grow with the vw ones instead of lagging behind.
+   2560px and up   frozen at 1.7777777777777777x the authored design, page centred. */
+
+@media (min-width: 1440px) and (max-width: 2559.98px) {
+  .ddsMarquee {
+    gap: calc(24 / 14.4 * 1vw);
+  }
+  .ddsMarqueeEyebrow {
+    margin: 0;
+    padding: 0 calc(40 / 14.4 * 1vw);
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: 1.5;
+    letter-spacing: calc(-0.5 / 14.4 * 1vw);
+  }
+  .ddsMarqueeTrack {
+    gap: calc(107 / 14.4 * 1vw);
+    padding: 0 calc(40 / 14.4 * 1vw);
+  }
+  .ddsMarqueeItem {
+    height: calc(37 / 14.4 * 1vw);
+  }
+  .ddsMarqueeItem img {
+    width: auto;
+    height: 100%;
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  .ddsMarqueeItem {
+    height: calc(var(--h) * var(--k));
+  }
+  .ddsMarqueeItem3 img {
+    width: calc(100.85 / 37 * var(--h));
+  }
+  .ddsMarqueeItem4 img {
+    width: calc(43.44 / 37 * var(--h));
+  }
+  .ddsMarqueeItem7 img {
+    width: calc(102.19 / 37 * var(--h));
+  }
+  .ddsMarqueeItem8 img {
+    width: calc(113.58 / 37 * var(--h));
+  }
+  .ddsMarqueeItem10 img {
+    width: calc(106.09 / 37 * var(--h));
+  }
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+}
+
+@media (min-width: 2560px) {
+  /* Stop the page itself from stretching; html keeps painting the page colour
+     in the gutters, so the frame reads as intentional margin. */
+
+  /* The header is fixed, so it sits outside the centred body and needs the
+     same frame applied to itself. */
+  .ddsMarquee {
+    gap: 42.667px;
+  }
+  .ddsMarqueeEyebrow {
+    margin: 0;
+    padding: 0 71.111px;
+    font-size: 28.444px;
+    line-height: 1.5;
+    letter-spacing: -0.889px;
+  }
+  .ddsMarqueeTrack {
+    gap: 190.222px;
+    padding: 0 71.111px;
+  }
+  .ddsMarqueeItem {
+    height: 65.778px;
+  }
+  .ddsMarqueeItem img {
+    width: auto;
+    height: 100%;
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  .ddsMarqueeItem {
+    --h: 65.778px;
+    height: calc(var(--h) * var(--k));
+  }
+  .ddsMarqueeItem3 img {
+    width: calc(100.85 / 37 * var(--h));
+  }
+  .ddsMarqueeItem4 img {
+    width: calc(43.44 / 37 * var(--h));
+  }
+  .ddsMarqueeItem7 img {
+    width: calc(102.19 / 37 * var(--h));
+  }
+  .ddsMarqueeItem8 img {
+    width: calc(113.58 / 37 * var(--h));
+  }
+  .ddsMarqueeItem10 img {
+    width: calc(106.09 / 37 * var(--h));
+  }
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+
+  /* Hand-written, kept last so it wins over the generated rules above.
+
+     The hero gradient is the one element that should not stop at the frame —
+     it runs to the screen edges, inset only by the hero's own padding. Negative
+     inline margins pull it back out of the centred body; the content column
+     keeps the frame so the headline stays where it was designed.
+     overflow-x:clip absorbs the classic-scrollbar overhang of 100vw without
+     creating a scroll container, so the fixed header is unaffected. */
+}
+
+.logos { --Logos-module: initial; }
+.ddsLogos { --Logos-module: initial; }
+.ddsMarquee { --Logos-module: initial; }
+.ddsReveal { --Logos-module: initial; }
+.isLogosRevealed { --Logos-module: initial; }
+.ddsMarqueeEyebrow { --Logos-module: initial; }
+.ddsMarqueeTrack { --Logos-module: initial; }
+.ddsMarqueeContent { --Logos-module: initial; }
+.ddsMarqueeItem { --Logos-module: initial; }
+.ddsMarqueeItem3 { --Logos-module: initial; }
+.ddsMarqueeItem4 { --Logos-module: initial; }
+.ddsMarqueeItem7 { --Logos-module: initial; }
+.ddsMarqueeItem8 { --Logos-module: initial; }
+.ddsMarqueeItem10 { --Logos-module: initial; }
+
+/* Preserved from the source CMS layout: it fixes the mobile text wrapping. */
+:global(#logos) {
+  margin-top: 32px;
+}
+@media (max-width: 767px) {
+  :global(#logos) [data-cms-key="logos.eyebrow"] {
+    width: calc(259 / 3.75 * 1vw);
+    height: calc(40 / 3.75 * 1vw);
+  }
+  :global(#logos) {
+    margin-top: calc(16 / 3.75 * 1vw);
+    align-items: center;
+  }
+}
+@media (min-width: 1440px) and (max-width: 2559.98px) {
+  :global(#logos) {
+    margin-top: calc(32 / 14.4 * 1vw);
+  }
+}
+@media (min-width: 2560px) {
+  :global(#logos) {
+    margin-top: 56.889px;
+  }
+}

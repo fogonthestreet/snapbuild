@@ -1,0 +1,84 @@
+.intro,
+.heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.intro {
+  gap: calc(20 / 14.4 * 1vw);
+  margin-top: calc(16 / 14.4 * 1vw);
+}
+
+.heading { min-height: calc(260 / 14.4 * 1vw); gap: calc(16 / 14.4 * 1vw); }
+.title,
+.subtitle { margin: 0; text-align: center; }
+
+.title {
+  max-width: calc(984 / 14.4 * 1vw);
+  color: #000;
+  font-size: calc(76 / 14.4 * 1vw);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: calc(-3 / 76);
+}
+
+.subtitle {
+  max-width: calc(760 / 14.4 * 1vw);
+  color: rgba(0, 0, 0, 0.6);
+  font-size: calc(18 / 14.4 * 1vw);
+  font-weight: 500;
+  line-height: calc(24 / 18);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(14 / 14.4 * 1vw) calc(22 / 14.4 * 1vw);
+  border-radius: 12px;
+  background: #fff;
+  font-size: calc(14 / 14.4 * 1vw);
+  font-weight: 600;
+  line-height: calc(20 / 14);
+  text-decoration: none;
+}
+
+.ctaText {
+  background: linear-gradient(90deg, #ff6d3c, #ff6ba7 46%, #bb6dff);
+  background-clip: text;
+  color: transparent;
+}
+
+.headingMotionPending,
+.ctaMotionPending { opacity: 0; }
+.headingMotionReady { animation: fade-in 1.8s var(--motion-ease, ease) 160ms both; }
+.ctaMotionReady { animation: fade-in 1.1s var(--motion-ease, ease) 420ms both; }
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 1023px) {
+  .intro { gap: calc(20 / 8.1 * 1vw); margin-top: 0; }
+  .heading { min-height: calc(260 / 14.4 * 1vw); gap: calc(12 / 8.1 * 1vw); }
+  .title { max-width: none; font-size: calc(56 / 8.1 * 1vw); line-height: 1.1; }
+  .subtitle { max-width: calc(600 / 8.1 * 1vw); font-size: calc(18 / 8.1 * 1vw); }
+  .cta { padding: calc(14 / 8.1 * 1vw) calc(22 / 8.1 * 1vw); font-size: calc(14 / 8.1 * 1vw); }
+}
+
+@media (max-width: 767px) {
+  .intro { width: 100%; gap: calc(16 / 3.75 * 1vw); padding: 0 calc(16 / 3.75 * 1vw); box-sizing: border-box; }
+  .heading { min-height: 0; gap: calc(12 / 3.75 * 1vw); }
+  .title { font-size: calc(34 / 3.75 * 1vw); }
+  .subtitle { max-width: calc(300 / 3.75 * 1vw); font-size: calc(14 / 3.75 * 1vw); line-height: calc(20 / 14); }
+  .cta { padding: calc(10 / 3.75 * 1vw) calc(14 / 3.75 * 1vw); font-size: calc(13 / 3.75 * 1vw); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .headingMotionPending,
+  .headingMotionReady,
+  .ctaMotionPending,
+  .ctaMotionReady { opacity: 1; animation: none; }
+}

@@ -1,0 +1,1139 @@
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/4efb64c98564a485.woff2') format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/a19207ee16183cf9.woff2') format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/71a270ac7a117604.woff2') format("woff2");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/338e00cfcdd97ba5.woff2') format("woff2");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/75281c475ecb3a09.woff2') format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@layer components;
+
+@property --tw-duration {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-space-x-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-divide-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-leading {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-fraction {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ease {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-content {
+  syntax: "*";
+  inherits: false;
+  initial-value: "";
+}
+
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+.reveal.isVisible {
+	opacity: 1;
+	transform: none;
+}
+  @keyframes dds-marquee-scroll { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(var(--dds-marquee-loop-offset, -50%), 0, 0); } }
+
+  .ddsRmap {
+    --dds-rmap-col: calc(320 / 14.4 * 1vw);
+    --dds-rmap-pad: calc(40 / 14.4 * 1vw);
+    background: var(--background-primary, #f2f2f4);
+    color: var(--text-primary, #000);
+    font-family: var(--font-primary, "Satoshi Variable", sans-serif);
+    display: flex;
+    flex-direction: column;
+    gap: calc(56 / 14.4 * 1vw);
+    padding: calc(32 / 14.4 * 1vw) 0;
+    overflow: hidden;
+  }
+  .ddsRmapHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(20 / 14.4 * 1vw);
+    padding: 0 var(--dds-rmap-pad);
+  }
+  .ddsRmapTitle {
+    margin: 0;
+    color: var(--text-primary, #000);
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: 1.2308;
+    letter-spacing: calc(-1 / 14.4 * 1vw);
+    font-weight: 600;
+  }
+  .ddsRmapSubtitle {
+    margin: 0;
+    color: var(--text-secondary, #5a5b62);
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: 1.5;
+    font-weight: 500;
+  }
+
+  .ddsRmapScroller {
+    overflow-x: auto;
+    scrollbar-width: none;
+    cursor: grab;
+  }
+  .ddsRmapScroller::-webkit-scrollbar {
+    display: none;
+  }
+  .ddsRmapScroller.isDragging {
+    cursor: grabbing;
+    user-select: none;
+  }
+
+  .ddsRmapTrack {
+    position: relative;
+    width: max-content;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: var(--dds-rmap-col);
+    padding: 0 var(--dds-rmap-pad);
+  }
+
+  .ddsRmapTrack::before {
+    content: "";
+    position: absolute;
+    top: calc(16 / 14.4 * 1vw);
+    left: var(--dds-rmap-pad);
+    right: var(--dds-rmap-pad);
+    height: 1px;
+    background: rgba(0, 0, 0, 0.5);
+  }
+
+  .ddsRmapTrack::after {
+    content: "";
+    position: absolute;
+    top: calc(16 / 14.4 * 1vw);
+    left: var(--dds-rmap-pad);
+    width: calc(var(--dds-rmap-progress, 0) * var(--dds-rmap-col));
+    height: 1px;
+    background: #ff68a4;
+  }
+
+  .ddsRmapItem {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: calc(48 / 14.4 * 1vw);
+  }
+  .ddsRmapDot {
+    position: relative;
+    flex: 0 0 auto;
+    width: calc(32 / 14.4 * 1vw);
+    height: calc(32 / 14.4 * 1vw);
+    margin-left: calc(-12 / 14.4 * 1vw);
+    border-radius: 50%;
+    background: var(--background-primary, #f2f2f4);
+  }
+  .ddsRmapDotHalo,
+  .ddsRmapDotCore {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+  }
+  .ddsRmapDotHalo {
+    width: calc(20 / 14.4 * 1vw);
+    height: calc(20 / 14.4 * 1vw);
+    background: rgba(0, 0, 0, 0.6);
+    opacity: 0.12;
+  }
+  .ddsRmapDotCore {
+    width: calc(6 / 14.4 * 1vw);
+    height: calc(6 / 14.4 * 1vw);
+    background: rgba(0, 0, 0, 0.6);
+  }
+  .ddsRmapItem.isReached .ddsRmapDotHalo {
+    background: linear-gradient(
+      91.76deg,
+      rgb(255, 109, 61) 1.5%,
+      rgb(255, 108, 167) 56.4%,
+      rgb(187, 109, 255) 103.9%
+    );
+    opacity: 0.18;
+  }
+  .ddsRmapItem.isReached .ddsRmapDotCore {
+    background: linear-gradient(
+      91.76deg,
+      rgb(255, 109, 61) 1.5%,
+      rgb(255, 108, 167) 56.4%,
+      rgb(187, 109, 255) 103.9%
+    );
+  }
+
+  .ddsRmapBody {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: calc(117 / 14.4 * 1vw);
+    padding-right: calc(64 / 14.4 * 1vw);
+  }
+  .ddsRmapName {
+    margin: 0;
+    color: var(--text-primary, #000);
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: 1.5;
+    letter-spacing: calc(-0.5 / 14.4 * 1vw);
+    font-weight: 600;
+  }
+  .ddsRmapDesc {
+    margin: calc(8 / 14.4 * 1vw) 0 0;
+    color: var(--text-secondary, #5a5b62);
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: 1.4286;
+    font-weight: 500;
+  }
+  .ddsRmapDate {
+    margin: auto 0 0;
+    padding-top: calc(12 / 14.4 * 1vw);
+    color: var(--text-primary, #000);
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: 1.4286;
+    font-weight: 500;
+  }
+
+  @media (max-width: 1023px) {
+    .ddsRmap {
+      --dds-rmap-col: calc(320 / 8.1 * 1vw);
+      --dds-rmap-pad: calc(20 / 8.1 * 1vw);
+      gap: calc(56 / 8.1 * 1vw);
+      padding: calc(32 / 8.1 * 1vw) 0;
+    }
+    .ddsRmapHeader {
+      gap: calc(20 / 8.1 * 1vw);
+    }
+    .ddsRmapTitle {
+      font-size: calc(52 / 8.1 * 1vw);
+      letter-spacing: calc(-1 / 8.1 * 1vw);
+    }
+    .ddsRmapSubtitle {
+      font-size: calc(16 / 8.1 * 1vw);
+    }
+    .ddsRmapTrack::before,
+    .ddsRmapTrack::after {
+      top: calc(16 / 8.1 * 1vw);
+    }
+    .ddsRmapItem {
+      gap: calc(48 / 8.1 * 1vw);
+    }
+    .ddsRmapDot {
+      width: calc(32 / 8.1 * 1vw);
+      height: calc(32 / 8.1 * 1vw);
+      margin-left: calc(-12 / 8.1 * 1vw);
+    }
+    .ddsRmapDotHalo {
+      width: calc(20 / 8.1 * 1vw);
+      height: calc(20 / 8.1 * 1vw);
+    }
+    .ddsRmapDotCore {
+      width: calc(6 / 8.1 * 1vw);
+      height: calc(6 / 8.1 * 1vw);
+    }
+    .ddsRmapBody {
+      min-height: calc(117 / 8.1 * 1vw);
+      padding-right: calc(64 / 8.1 * 1vw);
+    }
+    .ddsRmapName {
+      font-size: calc(16 / 8.1 * 1vw);
+      letter-spacing: calc(-0.5 / 8.1 * 1vw);
+    }
+    .ddsRmapDesc {
+      margin-top: calc(8 / 8.1 * 1vw);
+      font-size: calc(14 / 8.1 * 1vw);
+    }
+    .ddsRmapDate {
+      padding-top: calc(12 / 8.1 * 1vw);
+      font-size: calc(14 / 8.1 * 1vw);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .ddsRmap {
+      --dds-rmap-col: calc(260 / 3.75 * 1vw);
+      --dds-rmap-pad: calc(16 / 3.75 * 1vw);
+      gap: calc(32 / 3.75 * 1vw);
+      padding: calc(32 / 3.75 * 1vw) 0;
+    }
+    .ddsRmapHeader {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: calc(8 / 3.75 * 1vw);
+    }
+    .ddsRmapTitle {
+      width: calc(279 / 3.75 * 1vw);
+      font-size: calc(32 / 3.75 * 1vw);
+      line-height: 1.25;
+      letter-spacing: calc(-1 / 3.75 * 1vw);
+    }
+    .ddsRmapSubtitle {
+      font-size: calc(14 / 3.75 * 1vw);
+      line-height: 1.4286;
+    }
+    .ddsRmapTrack {
+      padding-bottom: calc(24 / 3.75 * 1vw);
+    }
+    .ddsRmapTrack::before,
+    .ddsRmapTrack::after {
+      top: calc(16 / 3.75 * 1vw);
+    }
+    .ddsRmapItem {
+      gap: calc(24 / 3.75 * 1vw);
+    }
+    .ddsRmapDot {
+      width: calc(32 / 3.75 * 1vw);
+      height: calc(32 / 3.75 * 1vw);
+      margin-left: calc(-12 / 3.75 * 1vw);
+    }
+    .ddsRmapDotHalo {
+      width: calc(20 / 3.75 * 1vw);
+      height: calc(20 / 3.75 * 1vw);
+    }
+    .ddsRmapDotCore {
+      width: calc(6 / 3.75 * 1vw);
+      height: calc(6 / 3.75 * 1vw);
+    }
+    .ddsRmapBody {
+      min-height: calc(117 / 3.75 * 1vw);
+      padding-right: calc(24 / 3.75 * 1vw);
+    }
+    .ddsRmapName {
+      font-size: calc(14 / 3.75 * 1vw);
+      line-height: 1.4286;
+      letter-spacing: 0;
+    }
+    .ddsRmapDesc {
+      margin-top: calc(8 / 3.75 * 1vw);
+      font-size: calc(12 / 3.75 * 1vw);
+      line-height: 1.1667;
+    }
+    .ddsRmapDate {
+      padding-top: calc(12 / 3.75 * 1vw);
+      font-size: calc(12 / 3.75 * 1vw);
+      line-height: 1.1667;
+    }
+  }.ddsRmapDot{background:transparent}.ddsCookie.isVisible{opacity:1;transform:translateY(0);pointer-events:auto}
+
+@keyframes hero-copy-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes hero-media-enter {
+  from { opacity: 0; transform: translateY(46px) scale(0.975); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes logo-reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+:global(
+#roadmap) .ddsRmapTitle {
+  font-weight: 500 !important;
+}
+
+:global(
+#roadmap) .ddsRmapName {
+  font-weight: 500 !important;
+}
+
+:global(#roadmap) .ddsRmapTrack::after {
+  display: block;
+  width: calc(var(--dds-rmap-progress, 0) * var(--dds-rmap-col) + calc(4 / 14.4 * 1vw));
+}
+
+:global(#roadmap) .ddsRmapTrack {
+  /* Keep the physical padding and the line origin on the same responsive
+     variable. A legacy tablet layout rule used a 768px reference for the
+     padding while the roadmap itself uses 810px, shifting the line by 1px. */
+  padding-inline: var(--dds-rmap-pad);
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  :global(#roadmap) .ddsRmapTrack::after {
+    width: calc(var(--dds-rmap-progress, 0) * var(--dds-rmap-col) + calc(4 / 8.1 * 1vw));
+  }
+
+}
+
+@media (max-width: 1023px) {
+
+  /* The menu is toggled with display, which can't transition вЂ” so the panel and
+     its children animate instead. Going display:none -> flex replays them. */
+}
+
+@keyframes dds-menu-panel-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes dds-menu-item-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-menu-cta-in {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-next {
+  from { opacity: 0; transform: translateX(24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-prev {
+  from { opacity: 0; transform: translateX(-24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 767px) {
+
+  :global(
+  #roadmap) .ddsRmapSubtitle {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0;
+  }
+
+  :global(#roadmap) .ddsRmapTrack::after {
+    width: calc(var(--dds-rmap-progress, 0) * var(--dds-rmap-col) + calc(4 / 3.75 * 1vw));
+  }
+
+  /* Vertical scrolling stays with the browser; the horizontal axis is used to
+     page through the slides. */
+
+  /* The exported dividers use alpha. Under the sticky columns that exposes
+     the moving cells and makes one divider look doubled while scrolling. */
+}
+
+/* The step-2 render is a centred object, so the mobile 2/1 and tablet 1/1 crops
+   cut it off. It ships per-breakpoint reframes instead; `display: contents`
+   keeps the <img> laid out exactly as the unwrapped siblings. */
+
+/* Keep one static, contained logo group outside the mobile marquee layout. */
+
+@keyframes dds-btn-text-sweep {
+  from {
+    background-position: 100% 50%;
+  }
+  to {
+    background-position: 0% 50%;
+  }
+}
+@keyframes dds-btn-text-shine {
+  from {
+    background-position: 100% 50%, 0% 50%;
+  }
+  to {
+    background-position: 0% 50%, 0% 50%;
+  }
+}
+
+.ddsReveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.ddsReveal.isVisible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ddsReveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+:global(
+#roadmap) .ddsRmapHeader {
+  gap: calc(8 / 14.4 * 1vw);
+}
+@keyframes cta-blob-a {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(26%, 30%) scale(1.4);
+  }
+}
+@keyframes cta-blob-b {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-26%, -25%) scale(1.35);
+  }
+}
+@keyframes cta-shine {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate(-18%, 18%) scale(1.15);
+    opacity: 0.8;
+  }
+}
+@media (max-width: 1023px) {
+  :global(
+  #roadmap) .ddsRmapHeader {
+    gap: calc(8 / 8.1 * 1vw);
+  }
+}
+@media (max-width: 767px) {
+  :global(
+  #roadmap) .ddsRmapHeader {
+    gap: calc(8 / 3.75 * 1vw);
+  }
+}
+@media(max-width:1023px){
+
+.ddsMarquee.isVisible .ddsMarqueeTrack[data-marquee-built]{animation-play-state:running}
+}
+.ddsLightbox.isVisible { opacity: 1; }
+/* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+/* Pinning body (rather than overflow:hidden on html) keeps the page from
+   losing its scroll offset while the lightbox is open. */
+
+
+/* Generated by scripts/build-large-screen-css.mjs вЂ” do not edit by hand.
+   Run `npm run build` (or `node scripts/build-large-screen-css.mjs`) to refresh.
+
+   Keeps the 1440px desktop design coherent from 1440px up to 5K.
+   1440вЂ“2560px  the scale stays fluid вЂ” plain-px values are converted
+                    so they grow with the vw ones instead of lagging behind.
+   2560px and up   frozen at 1.7777777777777777x the authored design, page centred. */
+
+@media (min-width: 1440px) and (max-width: 2559.98px) {
+  .ddsRmap {
+    gap: calc(56 / 14.4 * 1vw);
+    padding: calc(32 / 14.4 * 1vw) 0;
+  }
+  .ddsRmapHeader {
+    gap: calc(20 / 14.4 * 1vw);
+    padding: 0 var(--dds-rmap-pad);
+  }
+  .ddsRmapTitle {
+    margin: 0;
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: 1.2308;
+    letter-spacing: calc(-1 / 14.4 * 1vw);
+  }
+  .ddsRmapSubtitle {
+    margin: 0;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: 1.5;
+  }
+  .ddsRmapTrack {
+    width: max-content;
+    padding: 0 var(--dds-rmap-pad);
+  }
+  .ddsRmapTrack::before {
+    top: calc(16 / 14.4 * 1vw);
+    left: var(--dds-rmap-pad);
+    right: var(--dds-rmap-pad);
+    height: 1px;
+  }
+  .ddsRmapTrack::after {
+    top: calc(16 / 14.4 * 1vw);
+    left: var(--dds-rmap-pad);
+    width: calc(var(--dds-rmap-progress, 0) * var(--dds-rmap-col));
+    height: 1px;
+  }
+  .ddsRmapItem {
+    gap: calc(48 / 14.4 * 1vw);
+  }
+  .ddsRmapDot {
+    width: calc(32 / 14.4 * 1vw);
+    height: calc(32 / 14.4 * 1vw);
+    margin-left: calc(-12 / 14.4 * 1vw);
+    border-radius: 50%;
+  }
+  .ddsRmapDotHalo,
+  .ddsRmapDotCore {
+    left: 50%;
+    top: 50%;
+    border-radius: 50%;
+  }
+  .ddsRmapDotHalo {
+    width: calc(20 / 14.4 * 1vw);
+    height: calc(20 / 14.4 * 1vw);
+  }
+  .ddsRmapDotCore {
+    width: calc(6 / 14.4 * 1vw);
+    height: calc(6 / 14.4 * 1vw);
+  }
+  .ddsRmapBody {
+    width: 100%;
+    min-height: calc(117 / 14.4 * 1vw);
+    padding-right: calc(64 / 14.4 * 1vw);
+  }
+  .ddsRmapName {
+    margin: 0;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: 1.5;
+    letter-spacing: calc(-0.5 / 14.4 * 1vw);
+  }
+  .ddsRmapDesc {
+    margin: calc(8 / 14.4 * 1vw) 0 0;
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: 1.4286;
+  }
+  .ddsRmapDate {
+    margin: auto 0 0;
+    padding-top: calc(12 / 14.4 * 1vw);
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: 1.4286;
+  }
+  :global(#roadmap) .ddsRmapTrack::after {
+    width: calc(var(--dds-rmap-progress, 0) * var(--dds-rmap-col) + calc(4 / 14.4 * 1vw));
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  :global(
+#roadmap) .ddsRmapHeader {
+    gap: calc(8 / 14.4 * 1vw);
+  }
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+}
+
+@media (min-width: 2560px) {
+  /* Stop the page itself from stretching; html keeps painting the page colour
+     in the gutters, so the frame reads as intentional margin. */
+
+  /* The header is fixed, so it sits outside the centred body and needs the
+     same frame applied to itself. */
+  .ddsRmap {
+    --dds-rmap-col: 568.889px;
+    --dds-rmap-pad: 71.111px;
+    gap: 99.556px;
+    padding: 56.889px 0;
+  }
+  .ddsRmapHeader {
+    gap: 35.556px;
+    padding: 0 var(--dds-rmap-pad);
+  }
+  .ddsRmapTitle {
+    margin: 0;
+    font-size: 92.444px;
+    line-height: 1.2308;
+    letter-spacing: -1.778px;
+  }
+  .ddsRmapSubtitle {
+    margin: 0;
+    font-size: 28.444px;
+    line-height: 1.5;
+  }
+  .ddsRmapTrack {
+    width: max-content;
+    padding: 0 var(--dds-rmap-pad);
+  }
+  .ddsRmapTrack::before {
+    top: 28.444px;
+    left: var(--dds-rmap-pad);
+    right: var(--dds-rmap-pad);
+    height: 1px;
+  }
+  .ddsRmapTrack::after {
+    top: 28.444px;
+    left: var(--dds-rmap-pad);
+    width: calc(var(--dds-rmap-progress, 0) * var(--dds-rmap-col));
+    height: 1px;
+  }
+  .ddsRmapItem {
+    gap: 85.333px;
+  }
+  .ddsRmapDot {
+    width: 56.889px;
+    height: 56.889px;
+    margin-left: -21.333px;
+    border-radius: 50%;
+  }
+  .ddsRmapDotHalo,
+  .ddsRmapDotCore {
+    left: 50%;
+    top: 50%;
+    border-radius: 50%;
+  }
+  .ddsRmapDotHalo {
+    width: 35.556px;
+    height: 35.556px;
+  }
+  .ddsRmapDotCore {
+    width: 10.667px;
+    height: 10.667px;
+  }
+  .ddsRmapBody {
+    width: 100%;
+    min-height: 208px;
+    padding-right: 113.778px;
+  }
+  .ddsRmapName {
+    margin: 0;
+    font-size: 28.444px;
+    line-height: 1.5;
+    letter-spacing: -0.889px;
+  }
+  .ddsRmapDesc {
+    margin: 14.222px 0 0;
+    font-size: 24.889px;
+    line-height: 1.4286;
+  }
+  .ddsRmapDate {
+    margin: auto 0 0;
+    padding-top: 21.333px;
+    font-size: 24.889px;
+    line-height: 1.4286;
+  }
+  :global(#roadmap) .ddsRmapTrack::after {
+    width: calc(var(--dds-rmap-progress, 0) * var(--dds-rmap-col) + 7.111px);
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  :global(
+#roadmap) .ddsRmapHeader {
+    gap: 14.222px;
+  }
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+
+  /* Hand-written, kept last so it wins over the generated rules above.
+
+     The hero gradient is the one element that should not stop at the frame вЂ”
+     it runs to the screen edges, inset only by the hero's own padding. Negative
+     inline margins pull it back out of the centred body; the content column
+     keeps the frame so the headline stays where it was designed.
+     overflow-x:clip absorbs the classic-scrollbar overhang of 100vw without
+     creating a scroll container, so the fixed header is unaffected. */
+}
+
+.roadmap { --Roadmap-module: initial; }
+.ddsRmap { --Roadmap-module: initial; }
+.ddsReveal { --Roadmap-module: initial; }
+.isVisible { --Roadmap-module: initial; }
+.ddsRmapHeader { --Roadmap-module: initial; }
+.ddsRmapTitle { --Roadmap-module: initial; }
+.ddsRmapSubtitle { --Roadmap-module: initial; }
+.ddsRmapScroller { --Roadmap-module: initial; }
+.ddsRmapTrack { --Roadmap-module: initial; }
+.ddsRmapItem { --Roadmap-module: initial; }
+.isReached { --Roadmap-module: initial; }
+.ddsRmapDot { --Roadmap-module: initial; }
+.ddsRmapDotHalo { --Roadmap-module: initial; }
+.ddsRmapDotCore { --Roadmap-module: initial; }
+.ddsRmapBody { --Roadmap-module: initial; }
+.ddsRmapName { --Roadmap-module: initial; }
+.ddsRmapDesc { --Roadmap-module: initial; }
+.ddsRmapDate { --Roadmap-module: initial; }
+

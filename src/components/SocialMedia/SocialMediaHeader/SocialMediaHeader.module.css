@@ -1,0 +1,4 @@
+.header { display: flex; align-items: flex-start; margin-bottom: calc(24 / 14.4 * 1vw); }
+.title { margin: 0; color: var(--text-primary, #000); font-size: calc(52 / 14.4 * 1vw); line-height: 1.23; letter-spacing: calc(-1 / 14.4 * 1vw); font-weight: 500; }
+@media (max-width: 1023px) { .header { margin-bottom: calc(20 / 8.1 * 1vw); } .title { font-size: calc(52 / 8.1 * 1vw); } }
+@media (max-width: 767px) { .header { margin-bottom: calc(16 / 3.75 * 1vw); } .title { font-size: calc(32 / 3.75 * 1vw); line-height: 1.25; letter-spacing: calc(-0.5 / 3.75 * 1vw); } }

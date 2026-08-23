@@ -1,0 +1,175 @@
+.card {
+  position: relative;
+  display: flex;
+  min-height: calc(506 / 14.4 * 1vw);
+  padding: calc(28 / 14.4 * 1vw);
+  flex-direction: column;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  background: #fff;
+}
+.featured {
+  border-color: rgba(255, 109, 61, 0.45);
+  background: linear-gradient(145deg, #fff 18%, #fff4ef 100%);
+  box-shadow: 0 12px 32px rgba(255, 109, 61, 0.1);
+}
+.intro {
+  min-height: calc(150 / 14.4 * 1vw);
+}
+.name {
+  margin: 0;
+  font-size: calc(28 / 14.4 * 1vw);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: calc(-0.8 / 14.4 * 1vw);
+}
+.description {
+  margin: calc(10 / 14.4 * 1vw) 0 0;
+  color: #5a5b62;
+  font-size: calc(16 / 14.4 * 1vw);
+  line-height: 1.4;
+}
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: calc(8 / 14.4 * 1vw);
+  margin-top: calc(28 / 14.4 * 1vw);
+}
+.price {
+  margin: 0;
+  font-size: calc(30 / 14.4 * 1vw);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: calc(-1 / 14.4 * 1vw);
+}
+.period {
+  color: #777880;
+  font-size: calc(14 / 14.4 * 1vw);
+}
+.action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: calc(20 / 14.4 * 1vw);
+  padding: calc(14 / 14.4 * 1vw) calc(16 / 14.4 * 1vw);
+  border-radius: 12px;
+  color: #fff;
+  background: #16151a;
+  font-size: calc(15 / 14.4 * 1vw);
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+.featured .action {
+  background: linear-gradient(90deg, #ff6d3d, #ff6ba7 50%, #bb6dff);
+}
+.action:hover {
+  transform: translateY(-2px);
+  background: #000;
+}
+.action span {
+  font-size: 1.15em;
+}
+.divider {
+  height: 1px;
+  margin: calc(26 / 14.4 * 1vw) 0 calc(18 / 14.4 * 1vw);
+  background: #e8e8eb;
+}
+.included {
+  margin: 0;
+  font-size: calc(14 / 14.4 * 1vw);
+  font-weight: 500;
+}
+.features {
+  display: flex;
+  margin: calc(14 / 14.4 * 1vw) 0 0;
+  padding: 0;
+  flex-direction: column;
+  gap: calc(10 / 14.4 * 1vw);
+  list-style: none;
+}
+
+@media (max-width: 1023px) {
+  .card {
+    min-height: calc(476 / 8.1 * 1vw);
+    padding: calc(20 / 8.1 * 1vw);
+    border-radius: 16px;
+  }
+  .intro {
+    min-height: calc(154 / 8.1 * 1vw);
+  }
+  .name {
+    font-size: calc(25 / 8.1 * 1vw);
+  }
+  .description {
+    margin-top: calc(8 / 8.1 * 1vw);
+    font-size: calc(14 / 8.1 * 1vw);
+  }
+  .priceRow {
+    gap: calc(6 / 8.1 * 1vw);
+    margin-top: calc(24 / 8.1 * 1vw);
+  }
+  .price {
+    font-size: calc(26 / 8.1 * 1vw);
+  }
+  .period,
+  .included {
+    font-size: calc(13 / 8.1 * 1vw);
+  }
+  .action {
+    margin-top: calc(18 / 8.1 * 1vw);
+    padding: calc(13 / 8.1 * 1vw) calc(14 / 8.1 * 1vw);
+    font-size: calc(14 / 8.1 * 1vw);
+  }
+  .divider {
+    margin: calc(22 / 8.1 * 1vw) 0 calc(16 / 8.1 * 1vw);
+  }
+  .features {
+    margin-top: calc(12 / 8.1 * 1vw);
+    gap: calc(9 / 8.1 * 1vw);
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    min-height: 0;
+    padding: calc(20 / 3.75 * 1vw);
+    border-radius: 16px;
+  }
+  .intro {
+    min-height: 0;
+  }
+  .name {
+    font-size: calc(24 / 3.75 * 1vw);
+    letter-spacing: calc(-0.5 / 3.75 * 1vw);
+  }
+  .description {
+    margin-top: calc(8 / 3.75 * 1vw);
+    font-size: calc(14 / 3.75 * 1vw);
+  }
+  .priceRow {
+    gap: calc(6 / 3.75 * 1vw);
+    margin-top: calc(22 / 3.75 * 1vw);
+  }
+  .price {
+    font-size: calc(27 / 3.75 * 1vw);
+  }
+  .period,
+  .included {
+    font-size: calc(13 / 3.75 * 1vw);
+  }
+  .action {
+    margin-top: calc(16 / 3.75 * 1vw);
+    padding: calc(13 / 3.75 * 1vw) calc(14 / 3.75 * 1vw);
+    font-size: calc(14 / 3.75 * 1vw);
+  }
+  .divider {
+    margin: calc(20 / 3.75 * 1vw) 0 calc(16 / 3.75 * 1vw);
+  }
+  .features {
+    margin-top: calc(12 / 3.75 * 1vw);
+    gap: calc(9 / 3.75 * 1vw);
+  }
+}

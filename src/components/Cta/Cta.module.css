@@ -1,0 +1,1197 @@
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/4efb64c98564a485.woff2') format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/a19207ee16183cf9.woff2') format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/71a270ac7a117604.woff2') format("woff2");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/338e00cfcdd97ba5.woff2') format("woff2");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "TT Commons Pro";
+	src: url('/fonts/75281c475ecb3a09.woff2') format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@layer components;
+
+@property --tw-duration {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-space-x-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-divide-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-leading {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-numeric-fraction {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+
+@property --tw-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-ease {
+  syntax: "*";
+  inherits: false
+}
+
+@property --tw-content {
+  syntax: "*";
+  inherits: false;
+  initial-value: "";
+}
+
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+
+.cta {
+	overflow: hidden;
+	--container-radius: 0;
+}
+.reveal.isVisible {
+	opacity: 1;
+	transform: none;
+}
+  @keyframes dds-marquee-scroll { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(var(--dds-marquee-loop-offset, -50%), 0, 0); } }
+
+  .ddsLaunch[data-cms-section="cta.launch"] {
+    position: relative;
+    overflow: hidden;
+    border-radius: calc(32 / 14.4 * 1vw);
+    background-color: #ffffff;
+    background-image: linear-gradient(157deg, #ffffff 11%, #ffcdb3 33%, #ffa4b6 53%, #ffb2e9 67%, #d4d6ff 90%, #d4d6ff 97%, #ffffff 100%);
+    color: #000000;
+    font-family: var(--font-primary, "TT Commons Pro", sans-serif);
+    padding: calc(96 / 14.4 * 1vw) 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .ddsLaunchDust {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: calc(15 / 14.4 * 1vw);
+    opacity: 0.2;
+    mix-blend-mode: plus-lighter;
+    pointer-events: none;
+  }
+  .ddsLaunchDust img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ddsLaunchDustT, .ddsLaunchDustM { display: none; }
+  .ddsLaunchContent {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: calc(32 / 14.4 * 1vw);
+    max-width: calc(898 / 14.4 * 1vw);
+    margin: 0 auto;
+  }
+  .ddsLaunchIntro { display: flex; flex-direction: column; align-items: center; gap: calc(16 / 14.4 * 1vw); }
+  .ddsLaunchTitle {
+    margin: 0;
+    text-align: center;
+    color: #000000;
+    font-weight: 600;
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-1.25 / 14.4 * 1vw);
+  }
+  .ddsLaunchSubtitle {
+    margin: 0;
+    text-align: center;
+    color: #000000;
+    font-weight: 500;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .ddsLaunchActions { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: calc(12 / 14.4 * 1vw); }
+  .ddsLaunchBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: #ffffff;
+    border-radius: calc(24 / 14.4 * 1vw);
+    padding: calc(14 / 14.4 * 1vw) calc(20 / 14.4 * 1vw);
+    font-weight: 600;
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+  }
+  .ddsLaunchBtnText { background: linear-gradient(90deg, #ff6d3c, #ff6ba7 46%, #bb6dff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+  @media (max-width: 1023px) {
+    .ddsLaunch { padding: calc(72 / 8.1 * 1vw) 0; border-radius: calc(32 / 8.1 * 1vw); }
+    .ddsLaunchDust { border-radius: calc(15 / 8.1 * 1vw); }
+    .ddsLaunchDustD { display: none; }
+    .ddsLaunchDustT { display: block; }
+    .ddsLaunchContent { max-width: calc(658 / 8.1 * 1vw); gap: calc(32 / 8.1 * 1vw); }
+    .ddsLaunchIntro { gap: calc(16 / 8.1 * 1vw); }
+    .ddsLaunchTitle { font-size: calc(52 / 8.1 * 1vw); letter-spacing: calc(-1.25 / 8.1 * 1vw); }
+    .ddsLaunchSubtitle { font-size: calc(16 / 8.1 * 1vw); }
+    .ddsLaunchActions { gap: calc(12 / 8.1 * 1vw); }
+    .ddsLaunchBtn { padding: calc(14 / 8.1 * 1vw) calc(20 / 8.1 * 1vw); font-size: calc(14 / 8.1 * 1vw); border-radius: calc(24 / 8.1 * 1vw); }
+  }
+
+  @media (max-width: 767px) {
+    .ddsLaunch { padding: calc(64 / 3.75 * 1vw) calc(32 / 3.75 * 1vw); border-radius: calc(32 / 3.75 * 1vw); }
+    .ddsLaunchDust { border-radius: calc(15 / 3.75 * 1vw); }
+    .ddsLaunchDustT { display: none; }
+    .ddsLaunchDustM { display: block; inset: auto; left: calc(-8 / 3.75 * 1vw); top: calc(26 / 3.75 * 1vw); width: calc(388 / 3.75 * 1vw); height: calc(388 / 3.75 * 1vw); }
+    .ddsLaunchContent { max-width: none; gap: calc(24 / 3.75 * 1vw); }
+    .ddsLaunchIntro { gap: calc(12 / 3.75 * 1vw); }
+    .ddsLaunchTitle { font-size: calc(32 / 3.75 * 1vw); line-height: calc(40 / 32); letter-spacing: calc(-1.25 / 3.75 * 1vw); }
+    .ddsLaunchSubtitle { font-size: calc(14 / 3.75 * 1vw); line-height: calc(20 / 14); }
+    .ddsLaunchActions { gap: calc(12 / 3.75 * 1vw); }
+    .ddsLaunchBtn { padding: calc(12 / 3.75 * 1vw) calc(16 / 3.75 * 1vw); font-size: calc(12 / 3.75 * 1vw); line-height: calc(16 / 12); border-radius: 9999px; }
+  }
+
+
+
+
+  .ddsLaunch[data-cms-section="cta.launch"] {
+    position: relative;
+    overflow: hidden;
+    border-radius: calc(32 / 14.4 * 1vw);
+    background-color: #ffffff;
+    background-image: linear-gradient(157deg, #ffffff 11%, #ffcdb3 33%, #ffa4b6 53%, #ffb2e9 67%, #d4d6ff 90%, #d4d6ff 97%, #ffffff 100%);
+    color: #000000;
+    font-family: var(--font-primary, "TT Commons Pro", sans-serif);
+    padding: calc(96 / 14.4 * 1vw) 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .ddsLaunchDust {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: calc(15 / 14.4 * 1vw);
+    opacity: 0.2;
+    mix-blend-mode: plus-lighter;
+    pointer-events: none;
+  }
+  .ddsLaunchDust img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ddsLaunchDustT, .ddsLaunchDustM { display: none; }
+  .ddsLaunchContent {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: calc(32 / 14.4 * 1vw);
+    max-width: calc(898 / 14.4 * 1vw);
+    margin: 0 auto;
+  }
+  .ddsLaunchIntro { display: flex; flex-direction: column; align-items: center; gap: calc(16 / 14.4 * 1vw); }
+  .ddsLaunchTitle {
+    margin: 0;
+    text-align: center;
+    color: #000000;
+    font-weight: 600;
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-0.5 / 14.4 * 1vw);
+  }
+  .ddsLaunchSubtitle {
+    margin: 0;
+    text-align: center;
+    color: #000000;
+    font-weight: 500;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .ddsLaunchActions { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: calc(12 / 14.4 * 1vw); }
+  .ddsLaunchBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: #ffffff;
+    border-radius: calc(24 / 14.4 * 1vw);
+    padding: calc(14 / 14.4 * 1vw) calc(20 / 14.4 * 1vw);
+    font-weight: 600;
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+  }
+  .ddsLaunchBtnText { background: linear-gradient(90deg, #ff6d3c, #ff6ba7 46%, #bb6dff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+  @media (max-width: 1023px) {
+    .ddsLaunch { padding: calc(72 / 8.1 * 1vw) 0; border-radius: calc(32 / 8.1 * 1vw); }
+    .ddsLaunchDust { border-radius: calc(15 / 8.1 * 1vw); }
+    .ddsLaunchDustD { display: none; }
+    .ddsLaunchDustT { display: block; }
+    .ddsLaunchContent { max-width: calc(658 / 8.1 * 1vw); gap: calc(32 / 8.1 * 1vw); }
+    .ddsLaunchIntro { gap: calc(16 / 8.1 * 1vw); }
+    .ddsLaunchTitle { font-size: calc(52 / 8.1 * 1vw); letter-spacing: calc(-0.5 / 8.1 * 1vw); }
+    .ddsLaunchSubtitle { font-size: calc(16 / 8.1 * 1vw); }
+    .ddsLaunchActions { gap: calc(12 / 8.1 * 1vw); }
+    .ddsLaunchBtn { padding: calc(14 / 8.1 * 1vw) calc(20 / 8.1 * 1vw); font-size: calc(14 / 8.1 * 1vw); border-radius: calc(24 / 8.1 * 1vw); }
+  }
+
+  @media (max-width: 767px) {
+    .ddsLaunch { padding: calc(64 / 3.75 * 1vw) calc(32 / 3.75 * 1vw); border-radius: calc(32 / 3.75 * 1vw); }
+    .ddsLaunchDust { border-radius: calc(15 / 3.75 * 1vw); }
+    .ddsLaunchDustT { display: none; }
+    .ddsLaunchDustM { display: block; inset: auto; left: calc(-8 / 3.75 * 1vw); top: calc(26 / 3.75 * 1vw); width: calc(388 / 3.75 * 1vw); height: calc(388 / 3.75 * 1vw); }
+    .ddsLaunchContent { max-width: none; gap: calc(24 / 3.75 * 1vw); }
+    .ddsLaunchIntro { gap: calc(12 / 3.75 * 1vw); }
+    .ddsLaunchTitle { font-size: calc(32 / 3.75 * 1vw); line-height: calc(40 / 32); letter-spacing: calc(-0.5 / 3.75 * 1vw); }
+    .ddsLaunchSubtitle { font-size: calc(14 / 3.75 * 1vw); line-height: calc(20 / 14); }
+    .ddsLaunchActions { gap: calc(12 / 3.75 * 1vw); }
+    .ddsLaunchBtn { padding: calc(12 / 3.75 * 1vw) calc(16 / 3.75 * 1vw); font-size: calc(12 / 3.75 * 1vw); line-height: calc(16 / 12); border-radius: 9999px; }
+  }@media (max-width:767px){:global(#cta) .ddsLaunchContent{width:100%;max-width:100%;margin-left:0;margin-right:0;padding-left:16px;padding-right:16px;box-sizing:border-box}:global(#cta) .ddsLaunchTitle,:global(#cta) .ddsLaunchSubtitle{width:auto;max-width:100%}}.ddsCookie.isVisible{opacity:1;transform:translateY(0);pointer-events:auto}
+
+:where(.ddsBtn, .ddsMainLink, .ddsTabsTab, .ddsAppPreviewCta, .ddsLaunchBtn, .ddsMainMenuLink):is(:hover, :focus-visible) {
+  text-decoration: none !important;
+}
+
+@keyframes hero-copy-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes hero-media-enter {
+  from { opacity: 0; transform: translateY(46px) scale(0.975); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes logo-reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1023px) {
+
+  /* The menu is toggled with display, which can't transition — so the panel and
+     its children animate instead. Going display:none -> flex replays them. */
+}
+
+@keyframes dds-menu-panel-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes dds-menu-item-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-menu-cta-in {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-next {
+  from { opacity: 0; transform: translateX(24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes dds-slide-in-prev {
+  from { opacity: 0; transform: translateX(-24%); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 767px) {
+
+  :global(
+  #cta) .ddsLaunchSubtitle {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0;
+  }
+
+  /* Vertical scrolling stays with the browser; the horizontal axis is used to
+     page through the slides. */
+
+  /* The exported dividers use alpha. Under the sticky columns that exposes
+     the moving cells and makes one divider look doubled while scrolling. */
+}
+
+@media (min-width: 1024px) {
+  :global(#cta) .ddsLaunchTitle {
+    font-size: 40px !important;
+  }
+}
+
+/* The step-2 render is a centred object, so the mobile 2/1 and tablet 1/1 crops
+   cut it off. It ships per-breakpoint reframes instead; `display: contents`
+   keeps the <img> laid out exactly as the unwrapped siblings. */
+
+/* Keep one static, contained logo group outside the mobile marquee layout. */
+
+.ddsLaunchBtn {
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: background var(--dds-btn-dur) var(--dds-btn-ease),
+    background-color var(--dds-btn-dur) var(--dds-btn-ease),
+    color var(--dds-btn-dur) var(--dds-btn-ease),
+    border-color var(--dds-btn-dur) var(--dds-btn-ease),
+    scale var(--dds-btn-dur) var(--dds-btn-ease);
+}
+
+.ddsLaunchBtn:active {
+  scale: 0.975;
+}
+
+
+.ddsLaunchBtn {
+  border-radius: 12px;
+}
+
+@keyframes dds-btn-text-sweep {
+  from {
+    background-position: 100% 50%;
+  }
+  to {
+    background-position: 0% 50%;
+  }
+}
+
+
+.ddsLaunchBtnText {
+  background-image: var(--dds-btn-shine-white), var(--dds-brand-gradient);
+  background-size: 400% 100%, 100% 100%;
+  background-position: 100% 50%, 0% 50%;
+  background-repeat: no-repeat, no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.ddsLaunchBtn:hover .ddsLaunchBtnText,
+.ddsLaunchBtn:focus-visible .ddsLaunchBtnText {
+  animation: dds-btn-text-shine 0.75s linear 1;
+}
+@keyframes dds-btn-text-shine {
+  from {
+    background-position: 100% 50%, 0% 50%;
+  }
+  to {
+    background-position: 0% 50%, 0% 50%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  
+  .ddsLaunchBtn:hover .ddsLaunchBtnText,
+  .ddsLaunchBtn:focus-visible .ddsLaunchBtnText {
+    animation: none;
+  }
+  
+  .ddsLaunchBtn:active {
+    scale: 1;
+  }
+}
+
+.ddsReveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.ddsReveal.isVisible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ddsReveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+:global(#cta) .ddsLaunchContent {
+  gap: 24px;
+}
+
+:global(
+#cta) .ddsLaunchIntro {
+  gap: calc(8 / 14.4 * 1vw);
+}
+:global(#cta) .ddsLaunchShine {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 30%;
+  height: 34%;
+  left: 35%;
+  top: 8%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0) 70%);
+  filter: blur(calc(46 / 14.4 * 1vw));
+  pointer-events: none;
+  will-change: transform;
+  animation: cta-shine 6s ease-in-out infinite;
+}
+@keyframes cta-blob-a {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(26%, 30%) scale(1.4);
+  }
+}
+@keyframes cta-blob-b {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-26%, -25%) scale(1.35);
+  }
+}
+@keyframes cta-shine {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate(-18%, 18%) scale(1.15);
+    opacity: 0.8;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :global(
+  #cta) .ddsLaunchShine {
+    animation: none;
+  }
+}
+:global(#cta) .ddsLaunchDust {
+  display: none;
+}
+:global(#cta) .ddsLaunchSubtitle {
+  display: none;
+}
+.ddsLaunchTitleResponsive {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .ddsLaunchContent {
+    width: min(calc(1100 / 14.4 * 1vw), 100%);
+    max-width: none;
+  }
+  :global(#cta) .ddsLaunchContent > .ddsLaunchIntro {
+    width: 100%;
+    height: auto;
+  }
+  :global(#cta) .ddsLaunchTitle {
+    width: 100%;
+    font-size: 48px;
+  }
+  :global(#cta) .ddsLaunchContent {
+    width: 1080px;
+    margin-left: 80px;
+    margin-right: 80px;
+  }
+}
+@media (max-width: 1023px) {
+  :global(
+  #cta) .ddsLaunchIntro {
+    gap: calc(8 / 8.1 * 1vw);
+  }
+  .ddsLaunchTitleDesktop {
+    display: none;
+  }
+  .ddsLaunchTitleResponsive {
+    display: inline;
+  }
+}
+@media (max-width: 767px) {
+  :global(
+  #cta) .ddsLaunchIntro {
+    gap: calc(8 / 3.75 * 1vw);
+  }
+}
+@media(max-width:1023px){
+
+.ddsMarquee.isVisible .ddsMarqueeTrack[data-marquee-built]{animation-play-state:running}
+}
+.ddsLightbox.isVisible { opacity: 1; }
+/* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+/* Pinning body (rather than overflow:hidden on html) keeps the page from
+   losing its scroll offset while the lightbox is open. */
+
+
+/* Generated by scripts/build-large-screen-css.mjs — do not edit by hand.
+   Run `npm run build` (or `node scripts/build-large-screen-css.mjs`) to refresh.
+
+   Keeps the 1440px desktop design coherent from 1440px up to 5K.
+   1440–2560px  the scale stays fluid — plain-px values are converted
+                    so they grow with the vw ones instead of lagging behind.
+   2560px and up   frozen at 1.7777777777777777x the authored design, page centred. */
+
+@media (min-width: 1440px) and (max-width: 2559.98px) {
+  .ddsLaunch[data-cms-section="cta.launch"] {
+    border-radius: calc(32 / 14.4 * 1vw);
+    padding: calc(96 / 14.4 * 1vw) 0;
+  }
+  .ddsLaunchDust {
+    inset: 0;
+    border-radius: calc(15 / 14.4 * 1vw);
+  }
+  .ddsLaunchDust img {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .ddsLaunchContent {
+    gap: calc(32 / 14.4 * 1vw);
+    max-width: calc(898 / 14.4 * 1vw);
+    margin: 0 auto;
+  }
+  .ddsLaunchIntro {
+    gap: calc(16 / 14.4 * 1vw);
+  }
+  .ddsLaunchTitle {
+    margin: 0;
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-1.25 / 14.4 * 1vw);
+  }
+  .ddsLaunchSubtitle {
+    margin: 0;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .ddsLaunchActions {
+    gap: calc(12 / 14.4 * 1vw);
+  }
+  .ddsLaunchBtn {
+    border-radius: calc(24 / 14.4 * 1vw);
+    padding: calc(14 / 14.4 * 1vw) calc(20 / 14.4 * 1vw);
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+  }
+  .ddsLaunch[data-cms-section="cta.launch"] {
+    border-radius: calc(32 / 14.4 * 1vw);
+    padding: calc(96 / 14.4 * 1vw) 0;
+  }
+  .ddsLaunchDust {
+    inset: 0;
+    border-radius: calc(15 / 14.4 * 1vw);
+  }
+  .ddsLaunchDust img {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .ddsLaunchContent {
+    gap: calc(32 / 14.4 * 1vw);
+    max-width: calc(898 / 14.4 * 1vw);
+    margin: 0 auto;
+  }
+  .ddsLaunchIntro {
+    gap: calc(16 / 14.4 * 1vw);
+  }
+  .ddsLaunchTitle {
+    margin: 0;
+    font-size: calc(52 / 14.4 * 1vw);
+    line-height: calc(64 / 52);
+    letter-spacing: calc(-0.5 / 14.4 * 1vw);
+  }
+  .ddsLaunchSubtitle {
+    margin: 0;
+    font-size: calc(16 / 14.4 * 1vw);
+    line-height: calc(24 / 16);
+  }
+  .ddsLaunchActions {
+    gap: calc(12 / 14.4 * 1vw);
+  }
+  .ddsLaunchBtn {
+    border-radius: calc(24 / 14.4 * 1vw);
+    padding: calc(14 / 14.4 * 1vw) calc(20 / 14.4 * 1vw);
+    font-size: calc(14 / 14.4 * 1vw);
+    line-height: calc(20 / 14);
+  }
+  :global(#cta) .ddsLaunchTitle {
+    font-size: calc(40 / 14.4 * 1vw) !important;
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  
+.ddsLaunchBtn {
+    border-radius: calc(12 / 14.4 * 1vw);
+  }
+  :global(#cta) .ddsLaunchContent {
+    gap: calc(24 / 14.4 * 1vw);
+  }
+  :global(
+#cta) .ddsLaunchIntro {
+    gap: calc(8 / 14.4 * 1vw);
+  }
+  :global(#cta) .ddsLaunchShine {
+    width: 30%;
+    height: 34%;
+    left: 35%;
+    top: 8%;
+    border-radius: 50%;
+  }
+  .ddsLaunchContent {
+    width: min(calc(1100 / 14.4 * 1vw), 100%);
+    max-width: none;
+  }
+  :global(#cta) .ddsLaunchContent > .ddsLaunchIntro {
+    width: 100%;
+    height: auto;
+  }
+  :global(#cta) .ddsLaunchTitle {
+    width: 100%;
+    font-size: calc(48 / 14.4 * 1vw);
+  }
+  :global(#cta) .ddsLaunchContent {
+    width: calc(1080 / 14.4 * 1vw);
+    margin-left: calc(80 / 14.4 * 1vw);
+    margin-right: calc(80 / 14.4 * 1vw);
+  }
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+}
+
+@media (min-width: 2560px) {
+  /* Stop the page itself from stretching; html keeps painting the page colour
+     in the gutters, so the frame reads as intentional margin. */
+
+  /* The header is fixed, so it sits outside the centred body and needs the
+     same frame applied to itself. */
+  .ddsLaunch[data-cms-section="cta.launch"] {
+    border-radius: 56.889px;
+    padding: 170.667px 0;
+  }
+  .ddsLaunchDust {
+    inset: 0;
+    border-radius: 26.667px;
+  }
+  .ddsLaunchDust img {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .ddsLaunchContent {
+    gap: 56.889px;
+    max-width: 1596.444px;
+    margin: 0 auto;
+  }
+  .ddsLaunchIntro {
+    gap: 28.444px;
+  }
+  .ddsLaunchTitle {
+    margin: 0;
+    font-size: 92.444px;
+    line-height: calc(64 / 52);
+    letter-spacing: -2.222px;
+  }
+  .ddsLaunchSubtitle {
+    margin: 0;
+    font-size: 28.444px;
+    line-height: calc(24 / 16);
+  }
+  .ddsLaunchActions {
+    gap: 21.333px;
+  }
+  .ddsLaunchBtn {
+    border-radius: 42.667px;
+    padding: 24.889px 35.556px;
+    font-size: 24.889px;
+    line-height: calc(20 / 14);
+  }
+  .ddsLaunch[data-cms-section="cta.launch"] {
+    border-radius: 56.889px;
+    padding: 170.667px 0;
+  }
+  .ddsLaunchDust {
+    inset: 0;
+    border-radius: 26.667px;
+  }
+  .ddsLaunchDust img {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .ddsLaunchContent {
+    gap: 56.889px;
+    max-width: 1596.444px;
+    margin: 0 auto;
+  }
+  .ddsLaunchIntro {
+    gap: 28.444px;
+  }
+  .ddsLaunchTitle {
+    margin: 0;
+    font-size: 92.444px;
+    line-height: calc(64 / 52);
+    letter-spacing: -0.889px;
+  }
+  .ddsLaunchSubtitle {
+    margin: 0;
+    font-size: 28.444px;
+    line-height: calc(24 / 16);
+  }
+  .ddsLaunchActions {
+    gap: 21.333px;
+  }
+  .ddsLaunchBtn {
+    border-radius: 42.667px;
+    padding: 24.889px 35.556px;
+    font-size: 24.889px;
+    line-height: calc(20 / 14);
+  }
+  :global(#cta) .ddsLaunchTitle {
+    font-size: 71.111px !important;
+  }
+  /* Keep one static, contained logo group outside the mobile marquee layout. */
+  
+.ddsLaunchBtn {
+    border-radius: 21.333px;
+  }
+  :global(#cta) .ddsLaunchContent {
+    gap: 42.667px;
+  }
+  :global(
+#cta) .ddsLaunchIntro {
+    gap: 14.222px;
+  }
+  :global(#cta) .ddsLaunchShine {
+    width: 30%;
+    height: 34%;
+    left: 35%;
+    top: 8%;
+    border-radius: 50%;
+    filter: blur(81.778px);
+  }
+  .ddsLaunchContent {
+    width: min(1955.556px, 100%);
+    max-width: none;
+  }
+  :global(#cta) .ddsLaunchContent > .ddsLaunchIntro {
+    width: 100%;
+    height: auto;
+  }
+  :global(#cta) .ddsLaunchTitle {
+    width: 100%;
+    font-size: 85.333px;
+  }
+  :global(#cta) .ddsLaunchContent {
+    width: 1920px;
+    margin-left: 142.222px;
+    margin-right: 142.222px;
+  }
+  /* margin:auto (not justify-content) so an image wider than the viewport
+   stays reachable on both sides when zoomed. */
+
+  /* Hand-written, kept last so it wins over the generated rules above.
+
+     The hero gradient is the one element that should not stop at the frame —
+     it runs to the screen edges, inset only by the hero's own padding. Negative
+     inline margins pull it back out of the centred body; the content column
+     keeps the frame so the headline stays where it was designed.
+     overflow-x:clip absorbs the classic-scrollbar overhang of 100vw without
+     creating a scroll container, so the fixed header is unaffected. */
+}
+
+.cta { --Cta-module: initial; }
+.ddsCta { --Cta-module: initial; }
+.ddsLaunch { --Cta-module: initial; }
+.ddsReveal { --Cta-module: initial; }
+.isVisible { --Cta-module: initial; }
+.ddsLaunchDust { --Cta-module: initial; }
+.ddsLaunchDustD { --Cta-module: initial; }
+.ddsLaunchDustT { --Cta-module: initial; }
+.ddsLaunchDustM { --Cta-module: initial; }
+.ddsLaunchShine { --Cta-module: initial; }
+.ddsLaunchContent { --Cta-module: initial; }
+.ddsLaunchIntro { --Cta-module: initial; }
+.ddsLaunchTitle { --Cta-module: initial; }
+.ddsLaunchTitleDesktop { --Cta-module: initial; }
+.ddsLaunchTitleResponsive { --Cta-module: initial; }
+.ddsLaunchSubtitle { --Cta-module: initial; }
+.ddsLaunchActions { --Cta-module: initial; }
+.ddsLaunchBtn { --Cta-module: initial; }
+.ddsLaunchBtnText { --Cta-module: initial; }

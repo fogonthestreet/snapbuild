@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SnapBuild
 
-## Getting Started
+Лендинг SnapBuild, собранный на Next.js 16 и React 19. Проект настроен на статический экспорт.
 
-First, run the development server:
+## Требования
+
+- Node.js 20 или новее
+- pnpm 10 (версия зафиксирована в `package.json`)
+
+Проверить установленные версии можно командами:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+node --version
+pnpm --version
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Запуск локально
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Установите зависимости:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   ```bash
+   pnpm install
+   ```
 
-## Learn More
+2. Запустите сервер разработки:
 
-To learn more about Next.js, take a look at the following resources:
+   ```bash
+   pnpm dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Откройте [http://localhost:3000](http://localhost:3000) в браузере.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Изменения в `app/`, `src/` и `public/` применяются автоматически во время работы сервера.
 
-## Deploy on Vercel
+## Проверки и production-сборка
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+# Проверка ESLint
+pnpm lint
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Production-сборка и проверка TypeScript
+pnpm build
+```
+
+Так как в `next.config.ts` включён `output: "export"`, после успешной сборки готовая статическая версия сайта появится в папке `out/`.
+
+Её можно запустить через любой статический HTTP-сервер, например:
+
+```bash
+npx serve out
+```
+
+## Основная структура
+
+- `app/` — точка входа и глобальные стили Next.js.
+- `src/components/` — компоненты секций лендинга и их CSS Modules.
+- `src/content/strings.ts` — все тексты интерфейса.
+- `public/` — изображения, шрифты и другие статические файлы.
+
+## Полезные команды
+
+| Команда | Назначение |
+| --- | --- |
+| `pnpm dev` | Запуск разработки на `localhost:3000` |
+| `pnpm lint` | Проверка ESLint |
+| `pnpm build` | Production-сборка в `out/` |
+| `pnpm start` | Запуск Next.js production-сервера; для статического экспорта используйте сервер для `out/` |

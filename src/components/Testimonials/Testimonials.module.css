@@ -1,0 +1,4 @@
+.section { background: var(--color-background, #f2f2f4); color: var(--text-primary, #000); padding: calc(112 / 14.4 * 1vw) calc(40 / 14.4 * 1vw); display: flex; flex-direction: column; gap: calc(56 / 14.4 * 1vw); font-family: var(--font-primary, "TT Commons Pro", sans-serif); }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(24 / 14.4 * 1vw); }
+@media (max-width: 1023px) { .section { padding: calc(72 / 8.1 * 1vw) calc(20 / 8.1 * 1vw); gap: calc(44 / 8.1 * 1vw); }.grid { gap: calc(16 / 8.1 * 1vw); } }
+@media (max-width: 767px) { .section { padding: calc(56 / 3.75 * 1vw) calc(16 / 3.75 * 1vw); gap: calc(36 / 3.75 * 1vw); }.grid { grid-template-columns: 1fr; gap: calc(12 / 3.75 * 1vw); } }

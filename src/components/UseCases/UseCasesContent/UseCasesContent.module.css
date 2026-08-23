@@ -1,0 +1,46 @@
+.body {
+  display: grid;
+  grid-template-columns: 24.5% minmax(0, 1fr);
+  align-items: stretch;
+  gap: calc(32 / 14.4 * 1vw);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+.media {
+  min-width: 0;
+}
+
+@media (max-width: 1023px) {
+  .body {
+    display: flex;
+    flex-direction: column;
+    gap: calc(24 / 8.1 * 1vw);
+  }
+
+  .list {
+    display: contents;
+  }
+
+  .media {
+    order: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .body {
+    gap: calc(10 / 3.75 * 1vw);
+  }
+}
+
+@media (min-width: 2560px) {
+  .body {
+    gap: 56.889px;
+  }
+}

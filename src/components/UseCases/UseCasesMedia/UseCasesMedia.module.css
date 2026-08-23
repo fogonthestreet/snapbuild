@@ -1,0 +1,52 @@
+.panel {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: calc(12 / 14.4 * 1vw);
+  aspect-ratio: 995 / 558;
+  background: #0d0d0d;
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.mediaActive {
+  opacity: 1;
+}
+
+@media (max-width: 1023px) {
+  .panel {
+    border-radius: calc(12 / 8.1 * 1vw);
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 767px) {
+  .panel {
+    border-radius: 6px;
+    touch-action: pan-y;
+  }
+}
+
+@media (min-width: 2560px) {
+  .panel {
+    border-radius: 21.333px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .media {
+    transition: none;
+  }
+}

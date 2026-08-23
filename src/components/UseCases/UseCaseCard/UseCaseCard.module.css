@@ -1,0 +1,157 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  gap: calc(5 / 14.4 * 1vw);
+  padding: calc(20 / 14.4 * 1vw) 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.card:first-child {
+  padding-top: 0;
+}
+
+.title {
+  margin: 0;
+  color: rgb(0 0 0 / 40%);
+  font-size: calc(20 / 14.4 * 1vw);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: calc(-0.5 / 14.4 * 1vw);
+  transition: color 0.3s ease;
+}
+
+.cardActive .title {
+  color: #000;
+}
+
+.description {
+  display: grid;
+  grid-template-rows: 0fr;
+  margin: 0;
+  color: var(--text-secondary, #5a5b62);
+  font-size: calc(14 / 14.4 * 1vw);
+  font-weight: 500;
+  line-height: 1.4286;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.4s ease;
+}
+
+.description > span {
+  display: block;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.cardActive .description {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.progress {
+  position: absolute;
+  right: 0;
+  bottom: calc(-1 * var(--use-case-rule));
+  left: 0;
+  height: var(--use-case-rule);
+  background: rgb(0 0 0 / 10%);
+}
+
+.progressFill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #ffcdb3 0%,
+    #ffa4b6 38%,
+    #ffb2e9 68%,
+    #d4d6ff 100%
+  );
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.cardActive .progressFill {
+  animation: fillProgress 8s linear forwards;
+}
+
+@keyframes fillProgress {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 1023px) {
+  .card,
+  .cardActive {
+    order: 1;
+    padding: calc(16 / 8.1 * 1vw) 0;
+  }
+
+  .card:first-child {
+    padding-top: calc(16 / 8.1 * 1vw);
+  }
+
+  .title {
+    font-size: calc(20 / 8.1 * 1vw);
+    line-height: calc(28 / 8.1 * 1vw);
+    letter-spacing: calc(-0.5 / 8.1 * 1vw);
+  }
+
+  .description {
+    font-size: calc(16 / 8.1 * 1vw);
+    line-height: calc(24 / 8.1 * 1vw);
+  }
+}
+
+@media (max-width: 767px) {
+  .card,
+  .cardActive {
+    padding: calc(12 / 3.75 * 1vw) 0;
+  }
+
+  .card:first-child {
+    padding-top: calc(12 / 3.75 * 1vw);
+  }
+
+  .title {
+    font-size: calc(16 / 3.75 * 1vw);
+    line-height: calc(22 / 3.75 * 1vw);
+    letter-spacing: 0;
+  }
+
+  .description {
+    font-size: calc(14 / 3.75 * 1vw);
+    line-height: calc(20 / 3.75 * 1vw);
+  }
+}
+
+@media (min-width: 2560px) {
+  .card {
+    gap: 8.889px;
+    padding: 35.556px 0;
+  }
+
+  .title {
+    font-size: 35.556px;
+    letter-spacing: -0.889px;
+  }
+
+  .description {
+    font-size: 24.889px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cardActive .progressFill {
+    animation: none;
+  }
+}
