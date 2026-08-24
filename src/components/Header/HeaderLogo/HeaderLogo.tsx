@@ -1,10 +1,10 @@
-import { assetPath } from "@/lib/assetPath";
+import { assetPath, sitePath } from "@/lib/assetPath";
 import styles from "../Header.module.css";
 export default function HeaderLogo() {
   return (
     <a
       className={styles.ddsMainLogo}
-      href="/"
+      href={sitePath()}
       aria-label="Снэпбилд"
       data-cms-link="header.logo.href"
       data-cms-no-generate=""

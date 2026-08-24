@@ -2,25 +2,25 @@
 import styles from "../Header.module.css";
 const links = [
   [
-    "/#use-cases",
+    "#use-cases",
     "header.nav.features.href.mobile",
     "header.nav.features.mobile",
     copy.Header.mobileFeatures,
   ],
   [
-    "/#process",
+    "#process",
     "header.nav.product.href.mobile",
     "header.nav.product.mobile",
     copy.Header.mobileProduct,
   ],
   [
-    "/#features",
+    "#features",
     "header.nav.safety.href.mobile",
     "header.nav.safety.mobile",
     copy.Header.mobileSecurity,
   ],
   [
-    "/#faq",
+    "#faq",
     "header.nav.faq.href.mobile",
     "header.nav.faq.mobile",
     copy.Header.mobileFaq,
