@@ -1,6 +1,7 @@
 ﻿import type { ReactNode } from "react";
 
 import cx from "classnames";
+import { assetPath } from "@/lib/assetPath";
 import styles from "../Features.module.css";
 
 export type FeaturePointProps = {
@@ -14,11 +15,12 @@ export type FeaturePointProps = {
 };
 
 export function FeaturePoint({ image, imageCmsKey, titleCmsKey, descCmsKey, title, description, icon }: FeaturePointProps) {
+  const imageSrc = assetPath(image);
   return (
     <article className={cx(styles.ddsWhySafePoint)}>
       <picture className={cx(styles.ddsWhySafeImage)}>
-        <source media="(max-width: 767px)" srcSet={image} />
-        <img src={image} alt="" data-cms-image={imageCmsKey} aria-hidden="true" />
+        <source media="(max-width: 767px)" srcSet={imageSrc} />
+        <img src={imageSrc} alt="" data-cms-image={imageCmsKey} aria-hidden="true" />
       </picture>
       <div className={cx(styles.ddsWhySafeCard)}>
         <span className={cx(styles.ddsWhySafeTile)} data-cms-image={imageCmsKey} data-cms-no-generate="" aria-hidden="true">

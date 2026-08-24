@@ -28,7 +28,7 @@ pnpm --version
    pnpm dev
    ```
 
-3. Откройте [http://localhost:3000/snapbuild/](http://localhost:3000/snapbuild/) в браузере.
+3. Откройте [http://localhost:3000](http://localhost:3000) в браузере.
 
 Изменения в `app/`, `src/` и `public/` применяются автоматически во время работы сервера.
 

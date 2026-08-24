@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import { assetPath } from "@/lib/assetPath";
 import styles from "../Faq.module.css";
 
 export type FaqItemData = {
@@ -33,7 +34,7 @@ export default function FaqItem({ item }: { item: FaqItemData }) {
         </p>
         <span className={styles.ddsAccordionIcon}>
           <img
-            src="/snapbuild/images/faq/c2663c497fb468e1.webp"
+            src={assetPath("/snapbuild/images/faq/c2663c497fb468e1.webp")}
             style={{ display: "block", objectFit: "fill" } as CSSProperties}
             width="100%"
             height="100%"

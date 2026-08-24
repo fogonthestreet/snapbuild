@@ -1,5 +1,6 @@
 ﻿import type { CSSProperties } from "react";
 import cx from "classnames";
+import { assetPath } from "@/lib/assetPath";
 
 import styles from "../Process.module.css";
 
@@ -14,11 +15,12 @@ type ProcessCardProps = {
 };
 
 export default function ProcessCard({ step, image, name, nameMobile, description, descriptionMobile, responsiveImage = false }: ProcessCardProps) {
-  const media = <img src={image} className={cx(styles.ddsStepsMedia, styles[`ddsStepsMedia${step}`])} data-cms-image={`process.step${step}.image`} alt="" {...(step === 1 ? { style: { objectFit: "cover" } as CSSProperties } : {})} />;
+  const imageSrc = assetPath(image);
+  const media = <img src={imageSrc} className={cx(styles.ddsStepsMedia, styles[`ddsStepsMedia${step}`])} data-cms-image={`process.step${step}.image`} alt="" {...(step === 1 ? { style: { objectFit: "cover" } as CSSProperties } : {})} />;
 
   return (
     <article className={cx(styles.ddsStepsCard)}>
-      {responsiveImage ? <picture className={cx(styles.ddsStepsPicture)}><source media="(max-width: 767px)" srcSet={image} /><source media="(max-width: 1023px)" srcSet={image} />{media}</picture> : media}
+      {responsiveImage ? <picture className={cx(styles.ddsStepsPicture)}><source media="(max-width: 767px)" srcSet={imageSrc} /><source media="(max-width: 1023px)" srcSet={imageSrc} />{media}</picture> : media}
       <div className={cx(styles.ddsStepsOverlay)}>
         <div className={cx(styles.ddsStepsCopy)}>
           <h3 className={cx(styles.ddsStepsName)}>

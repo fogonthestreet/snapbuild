@@ -1,3 +1,4 @@
+import { assetPath } from "@/lib/assetPath";
 import styles from "../Header.module.css";
 export default function HeaderLogo() {
   return (
@@ -12,7 +13,7 @@ export default function HeaderLogo() {
       data-cms-link-page-id="019f7fde-df04-7ed1-b554-24792c0e689c"
     >
       <img
-        src="/snapbuild/images/brand/582db07d8ccd60da.svg"
+        src={assetPath("/snapbuild/images/brand/582db07d8ccd60da.svg")}
         data-cms-logo=""
         data-cms-image="header.logo"
         data-cms-no-generate=""

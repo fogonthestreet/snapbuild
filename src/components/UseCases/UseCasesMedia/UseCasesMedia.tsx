@@ -1,5 +1,6 @@
 ﻿import cx from "classnames";
 
+import { assetPath } from "@/lib/assetPath";
 import type { UseCaseItem } from "../useCases.types";
 import styles from "./UseCasesMedia.module.css";
 
@@ -23,7 +24,7 @@ export default function UseCasesMedia({
           )}
           height={1620}
           key={item.media}
-          src={item.media}
+          src={assetPath(item.media)}
           width={2880}
         />
       ))}

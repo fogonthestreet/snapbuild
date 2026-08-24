@@ -1,10 +1,13 @@
 import type { NextConfig } from "next";
 
+const basePath = process.env.GITHUB_ACTIONS === "true" ? "/snapbuild" : "";
+
 const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
-  basePath: "/snapbuild",
-  assetPrefix: "/snapbuild/",
+  basePath,
+  assetPrefix: basePath,
+  env: { NEXT_PUBLIC_BASE_PATH: basePath },
   reactCompiler: true,
   images: {
     unoptimized: true,
