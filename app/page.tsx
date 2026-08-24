@@ -10,6 +10,7 @@ import SocialMedia from "@/components/SocialMedia/SocialMedia";
 import Compare from "@/components/Compare";
 import Features from "@/components/Features";
 import Roadmap from "@/components/Roadmap";
+import Implementation from "@/components/Implementation/Implementation";
 import Faq from "@/components/Faq";
 import Cta from "@/components/Cta";
 import Footer from "@/components/Footer";
@@ -28,6 +29,7 @@ export default function Home() {
       <Testimonials />
       <Pricing />
       <Features />
+      <Implementation />
       <Roadmap />
       <ContactForm />
       <Faq />

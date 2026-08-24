@@ -1,0 +1,28 @@
+.header {
+  display: block;
+}
+
+.title {
+  margin: 0;
+  color: #000;
+  font-family: var(--font-primary, "TT Commons Pro", sans-serif);
+  font-size: calc(52 / 14.4 * 1vw);
+  font-weight: 550;
+  line-height: calc(64 / 52);
+  letter-spacing: calc(-1.25 / 14.4 * 1vw);
+}
+
+@media (max-width: 1023px) {
+  .title {
+    font-size: calc(52 / 8.1 * 1vw);
+    letter-spacing: calc(-1.25 / 8.1 * 1vw);
+  }
+}
+
+@media (max-width: 767px) {
+  .title {
+    font-size: calc(32 / 3.75 * 1vw);
+    line-height: calc(40 / 32);
+    letter-spacing: calc(-1.25 / 3.75 * 1vw);
+  }
+}

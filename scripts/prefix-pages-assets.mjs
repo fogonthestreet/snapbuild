@@ -16,6 +16,8 @@ async function listCssFiles(directory) {
 
 for (const file of await listCssFiles("out")) {
   const css = await readFile(file, "utf8");
-  const prefixed = css.replace(/url\((['"])\/(fonts|images)\//g, `url($1${basePath}/$2/`);
+  // Next may minify `url("/fonts/…")` to `url(/fonts/…)`, so the quote is
+  // optional in the exported CSS.  Handle both forms for GitHub Pages.
+  const prefixed = css.replace(/url\((['"]?)\/(fonts|images)\//g, `url($1${basePath}/$2/`);
   if (prefixed !== css) await writeFile(file, prefixed);
 }

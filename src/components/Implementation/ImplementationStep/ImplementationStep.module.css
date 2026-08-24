@@ -1,0 +1,72 @@
+.step {
+  display: flex;
+  min-height: calc(292 / 14.4 * 1vw);
+  flex-direction: column;
+  padding: calc(28 / 14.4 * 1vw);
+  border-radius: 20px;
+  background: #fff;
+}
+
+.topline { display: flex; align-items: center; justify-content: space-between; }
+
+.number {
+  color: #777880;
+  font-size: calc(14 / 14.4 * 1vw);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.marker {
+  width: calc(16 / 14.4 * 1vw);
+  height: calc(16 / 14.4 * 1vw);
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff6d3d, #ff6ca7 55%, #bb6dff);
+}
+
+.content { margin-top: auto; padding-top: calc(42 / 14.4 * 1vw); }
+
+.title {
+  max-width: calc(400 / 14.4 * 1vw);
+  margin: 0;
+  font-size: calc(28 / 14.4 * 1vw);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: calc(-0.7 / 14.4 * 1vw);
+}
+
+.description {
+  max-width: calc(460 / 14.4 * 1vw);
+  margin: calc(14 / 14.4 * 1vw) 0 0;
+  color: #5a5b62;
+  font-size: calc(16 / 14.4 * 1vw);
+  line-height: 1.4;
+}
+
+.detail {
+  margin: calc(24 / 14.4 * 1vw) 0 0;
+  padding-top: calc(14 / 14.4 * 1vw);
+  border-top: 1px solid #e8e8eb;
+  color: #777880;
+  font-size: calc(14 / 14.4 * 1vw);
+  line-height: 1.3;
+}
+
+@media (max-width: 1023px) {
+  .step { min-height: calc(270 / 8.1 * 1vw); padding: calc(24 / 8.1 * 1vw); border-radius: calc(16 / 8.1 * 1vw); }
+  .number { font-size: calc(14 / 8.1 * 1vw); }
+  .marker { width: calc(16 / 8.1 * 1vw); height: calc(16 / 8.1 * 1vw); }
+  .content { padding-top: calc(32 / 8.1 * 1vw); }
+  .title { font-size: calc(26 / 8.1 * 1vw); letter-spacing: calc(-0.7 / 8.1 * 1vw); }
+  .description { margin-top: calc(14 / 8.1 * 1vw); font-size: calc(16 / 8.1 * 1vw); }
+  .detail { margin-top: calc(20 / 8.1 * 1vw); padding-top: calc(14 / 8.1 * 1vw); font-size: calc(14 / 8.1 * 1vw); }
+}
+
+@media (max-width: 767px) {
+  .step { min-height: calc(258 / 3.75 * 1vw); padding: calc(20 / 3.75 * 1vw); border-radius: 14px; }
+  .number { font-size: calc(13 / 3.75 * 1vw); }
+  .marker { width: calc(14 / 3.75 * 1vw); height: calc(14 / 3.75 * 1vw); }
+  .content { margin-top: 0; padding-top: calc(48 / 3.75 * 1vw); }
+  .title { max-width: none; font-size: calc(24 / 3.75 * 1vw); letter-spacing: calc(-0.5 / 3.75 * 1vw); }
+  .description { max-width: none; margin-top: calc(12 / 3.75 * 1vw); font-size: calc(15 / 3.75 * 1vw); }
+  .detail { margin-top: auto; padding-top: calc(14 / 3.75 * 1vw); font-size: calc(13 / 3.75 * 1vw); }
+}
