@@ -1,5 +1,9 @@
 # SnapBuild
 
+## Стенд
+
+Опубликованный стенд доступен по адресу: [https://fogonthestreet.github.io/snapbuild/](https://fogonthestreet.github.io/snapbuild/).
+
 Лендинг SnapBuild, собранный на Next.js 16 и React 19. Проект настроен на статический экспорт.
 
 ## Требования
